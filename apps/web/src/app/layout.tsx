@@ -30,26 +30,16 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: dark)", color: "#222831" },
-    { media: "(prefers-color-scheme: light)", color: "#ece4d6" },
-  ],
+  themeColor: "#222831",
+  colorScheme: "dark",
 };
-
-// Runs before paint so the stored theme never flashes. Storage access can throw (privacy modes).
-const themeScript = `try{var t=localStorage.getItem("cipher-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
       lang="en"
-      data-theme="dark"
-      suppressHydrationWarning
       className={`${inter.variable} ${jetbrains.variable} ${grotesk.variable} ${geist.variable}`}
     >
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
-      </head>
       <body className="min-h-screen">{children}</body>
     </html>
   );

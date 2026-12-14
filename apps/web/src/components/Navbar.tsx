@@ -6,7 +6,6 @@ import { NAV_LINKS } from "@/lib/content";
 import { buttonClass } from "./Button";
 import { GithubIconLink } from "./GithubLink";
 import { Logo } from "./Logo";
-import { ThemeToggle } from "./ThemeToggle";
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
@@ -36,7 +35,6 @@ export function Navbar() {
               Sepolia
             </span>
             <GithubIconLink />
-            <ThemeToggle />
             <a href="/app" className={buttonClass("primary", "hidden h-9 sm:inline-flex")}>
               Launch app
             </a>

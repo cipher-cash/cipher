@@ -17,7 +17,6 @@ import { cn } from "@/lib/cn";
 import { GithubIconLink } from "./GithubLink";
 import { Logo } from "./Logo";
 import { NetworkBanner } from "./NetworkBanner";
-import { ThemeToggle } from "./ThemeToggle";
 
 const NAV = [
   { href: "/app", label: "Dashboard", icon: LayoutDashboard },
@@ -88,7 +87,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           </nav>
           <div className="ml-auto flex items-center gap-2">
             <GithubIconLink />
-            <ThemeToggle />
             <ConnectButton chainStatus="icon" showBalance={false} accountStatus="address" />
           </div>
         </header>

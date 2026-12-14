@@ -17,14 +17,13 @@ import { GithubMark } from "@/components/GithubLink";
 import { ChainStrip } from "@/components/landing/ChainStrip";
 import { StatusConsole } from "@/components/landing/StatusConsole";
 import { ZkPipeline } from "@/components/landing/ZkPipeline";
-import { Logo } from "@/components/Logo";
+import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/Navbar";
 import { NetworkMatrix } from "@/components/NetworkMatrix";
 import { Pill, type Tone } from "@/components/Pill";
 import {
   FAQ,
   FEATURES,
-  NAV_LINKS,
   PHASES,
   REPO_URL,
   SECURITY_POINTS,
@@ -329,63 +328,7 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="border-t border-border pt-16 pb-10">
-        <div className={WRAP}>
-          <div className="flex flex-col justify-between gap-10 md:flex-row">
-            <div className="max-w-sm">
-              <Logo />
-              <p className="mt-3 text-sm text-muted">Universal EVM Privacy Infrastructure.</p>
-            </div>
-            <div className="grid grid-cols-2 gap-10 font-mono text-xs tracking-wider uppercase">
-              <div>
-                <h4 className="text-subtle">Protocol</h4>
-                <ul className="mt-3 space-y-2 text-muted">
-                  {NAV_LINKS.map((l) => (
-                    <li key={l.href}>
-                      <a href={l.href} className="hover:text-accent">
-                        {l.label}
-                      </a>
-                    </li>
-                  ))}
-                  <li>
-                    <a
-                      href={REPO_URL}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="inline-flex items-center gap-1.5 hover:text-accent"
-                    >
-                      <GithubMark className="size-3.5" /> GitHub
-                    </a>
-                  </li>
-                </ul>
-              </div>
-              <div>
-                <h4 className="text-subtle">Status</h4>
-                <ul className="mt-3 space-y-2 text-muted">
-                  <li>Not audited</li>
-                  <li>Sepolia testnet only</li>
-                  <li>Testnet first</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-          <p
-            aria-hidden="true"
-            className="mt-16 font-mono text-[clamp(3rem,15vw,13rem)] leading-[0.8] font-bold tracking-[0.05em] text-transparent select-none [-webkit-text-stroke:1px_var(--color-border-strong)]"
-          >
-            CIPHER
-          </p>
-          <div className="mt-8 flex flex-col justify-between gap-2 font-mono text-[11px] tracking-wider text-subtle uppercase sm:flex-row">
-            <p>
-              © 2026 CIPHER Protocol contributors ·{" "}
-              <a href={REPO_URL} target="_blank" rel="noreferrer" className="hover:text-accent">
-                cipher-cash/cipher
-              </a>
-            </p>
-            <p>Pre-audit software · Do not use with real funds</p>
-          </div>
-        </div>
-      </footer>
+      <Footer />
     </>
   );
 }

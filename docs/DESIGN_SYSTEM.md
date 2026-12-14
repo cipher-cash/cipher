@@ -5,23 +5,23 @@ charcoal with soft fog and film grain, circuit schematics carrying signal pulses
 ticks, monospace labels and data. It replaces the earlier copyhaste-inspired warm theme.
 
 Tokens live in `apps/web/src/app/globals.css`; every component uses token classes (`bg-surface`,
-`text-accent`, `border-border`, …), so the landing page, the `/app` console and `/docs` share one theme.
+`text-accent`, `border-border`, …), so the landing page, the `/app` console and `/docs` share one theme. The site is dark-only (no light theme, no toggle).
 
 ## Colour
 
 Palette chosen by the product owner (2026-12-14):
 [colorhunt 222831 · 393E46 · 948979 · DFD0B8](https://colorhunt.co/palette/222831393e46948979dfd0b8).
 
-| Token                            | Dark                              | Light                             | Use                                   |
-| -------------------------------- | --------------------------------- | --------------------------------- | ------------------------------------- |
-| `bg`                             | `#222831`                         | `#ece4d6`                         | page background (with the grid)       |
-| `surface` / `surface-2`          | `#282e37` / `#2f353e`             | `#f6f1e8` / `#e4d9c6`             | panels, cards, the proof chip         |
-| `border` / `border-strong`       | `#393e46` / `#4d525a`             | `#d3c6b0` / `#b3a690`             | hairlines, traces, inactive ticks     |
-| `text`                           | `#ece3d4`                         | `#222831`                         | headings, values                      |
-| `muted` / `subtle`               | `#c2b6a3` / `#948979`             | `#393e46` / `#6f675b`             | body / labels                         |
-| `accent` (signal)                | `#dfd0b8`                         | `#6f6455`                         | primary actions, active state, pulses |
-| `violet` (secondary signal)      | `#948979`                         | `#948979`                         | ragequit path, gradient end           |
-| `success` / `warning` / `danger` | `#a3c293` / `#e3b873` / `#e0857a` | `#4f7a43` / `#9a6a1c` / `#b0473a` | status (always with a text label)     |
+| Token                            | Dark                              | Use                                   |
+| -------------------------------- | --------------------------------- | ------------------------------------- |
+| `bg`                             | `#222831`                         | page background (with the grid)       |
+| `surface` / `surface-2`          | `#282e37` / `#2f353e`             | panels, cards, the proof chip         |
+| `border` / `border-strong`       | `#393e46` / `#4d525a`             | hairlines, traces, inactive ticks     |
+| `text`                           | `#ece3d4`                         | headings, values                      |
+| `muted` / `subtle`               | `#c2b6a3` / `#948979`             | body / labels                         |
+| `accent` (signal)                | `#dfd0b8`                         | primary actions, active state, pulses |
+| `violet` (secondary signal)      | `#948979`                         | ragequit path, gradient end           |
+| `success` / `warning` / `danger` | `#a3c293` / `#e3b873` / `#e0857a` | status (always with a text label)     |
 
 ## Logo
 

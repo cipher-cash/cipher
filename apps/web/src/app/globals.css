@@ -4,13 +4,10 @@
  * CIPHER design tokens — "blueprint / circuit".
  * Plain charcoal (#222831) with a fine dot texture, cream signal accent (#DFD0B8), taupe secondary (#948979), sharp panels with
  * corner ticks, Geist for text, Space Grotesk for display, JetBrains Mono for data and labels.
- * Dark is the default theme; light ("blueprint paper") is opt-in via [data-theme="light"].
+ * Dark only.
  */
 
-@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
-
-:root,
-:root[data-theme="dark"] {
+:root {
   /* Palette: #222831 · #393E46 · #948979 · #DFD0B8 (colorhunt.co/palette/222831393e46948979dfd0b8) */
   --color-bg: #222831;
   --color-surface: #282e37;
@@ -35,32 +32,6 @@
   --grain: 0.55;
   --glow: rgb(223 208 184 / 0.28);
   color-scheme: dark;
-}
-
-:root[data-theme="light"] {
-  --color-bg: #ece4d6;
-  --color-surface: #f6f1e8;
-  --color-surface-2: #e4d9c6;
-  --color-border: #d3c6b0;
-  --color-border-strong: #b3a690;
-  --color-text: #222831;
-  --color-muted: #393e46;
-  --color-subtle: #6f675b;
-  --color-accent: #6f6455;
-  --color-accent-soft: #e0d5c1;
-  --color-selection: #948979;
-  --color-info: #4a6178;
-  --color-violet: #948979;
-  --color-success: #4f7a43;
-  --color-warning: #9a6a1c;
-  --color-danger: #b0473a;
-  --fog-1: rgb(148 137 121 / 0.35);
-  --fog-2: rgb(223 208 184 / 0.7);
-  --fog-3: rgb(57 62 70 / 0.14);
-  --vignette: rgb(148 137 121 / 0.25);
-  --grain: 0.45;
-  --glow: rgb(57 62 70 / 0.2);
-  color-scheme: light;
 }
 
 @theme inline {

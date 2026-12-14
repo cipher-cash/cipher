@@ -2,7 +2,6 @@
 
 import { useAccount, useDisconnect, useSwitchChain } from "wagmi";
 import { buttonClass } from "@/components/Button";
-import { ThemeToggle } from "@/components/ThemeToggle";
 import { Card, Empty, ErrorNote, Row } from "@/components/ui";
 import { SUPPORTED_CHAINS, walletConnectEnabled } from "@/lib/wagmi";
 
@@ -19,12 +18,6 @@ export default function SettingsPage() {
         </p>
         <h1 className="mt-1 font-display text-3xl font-bold tracking-tight">Settings</h1>
       </div>
-      <Card title="Appearance">
-        <div className="flex items-center justify-between text-sm">
-          <span>Theme (stored only in this browser)</span>
-          <ThemeToggle />
-        </div>
-      </Card>
       <Card title="Wallet">
         {!isConnected ? (
           <Empty>No wallet connected.</Empty>
