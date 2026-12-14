@@ -23,3 +23,6 @@ circuits/build/
 
 .DS_Store
 Thumbs.db
+
+# Logo exploration (markfolio posters); the chosen mark is copied into apps/web
+logos/

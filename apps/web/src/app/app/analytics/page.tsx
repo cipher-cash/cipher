@@ -40,7 +40,10 @@ export default function AnalyticsPage() {
   return (
     <div className="grid gap-4">
       <div>
-        <h1 className="font-display text-3xl font-bold tracking-tight">Protocol analytics</h1>
+        <p className="font-mono text-[11px] tracking-[0.2em] text-subtle uppercase">
+          <span className="text-accent">~</span>/app/analytics
+        </p>
+        <h1 className="mt-1 font-display text-3xl font-bold tracking-tight">Protocol analytics</h1>
         <p className="mt-1 text-muted">
           Counts of finalized events only. CIPHER does not publish TVL or USD estimates: values
           would require price oracles and could mislead while the protocol is pre-audit.

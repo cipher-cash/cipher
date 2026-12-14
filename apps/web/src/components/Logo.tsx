@@ -1,24 +1,24 @@
-/** CIPHER mark: an open ring (the commitment) around a solid core (the secret), cut by a key slot. */
+/**
+ * CIPHER mark ("Keyhole", markfolio concept 3): a solid disc with a keyhole cut from it — privacy
+ * that only the key holder opens. Built on a 100-unit grid; fills only, so it follows currentColor.
+ */
 export function LogoMark({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 32 32" aria-hidden="true" className={className} fill="none">
-      <rect x="1" y="1" width="30" height="30" rx="9" fill="currentColor" />
+    <svg viewBox="10 10 80 80" aria-hidden="true" className={className}>
       <path
-        d="M21.5 10.2A8 8 0 1 0 21.5 21.8"
-        stroke="var(--color-bg)"
-        strokeWidth="3"
-        strokeLinecap="round"
+        fill="currentColor"
+        fillRule="evenodd"
+        d="M50 10A40 40 0 1 1 50 90A40 40 0 1 1 50 10Z M40 30H60V50H55V70H45V50H40Z"
       />
-      <circle cx="16" cy="16" r="3" fill="var(--color-accent)" />
     </svg>
   );
 }
 
 export function Logo() {
   return (
-    <span className="flex items-center gap-2">
-      <LogoMark className="size-8 text-text" />
-      <span className="font-display text-lg font-bold tracking-tight">CIPHER</span>
+    <span className="flex items-center gap-2.5">
+      <LogoMark className="size-7 text-accent" />
+      <span className="font-mono text-base font-semibold tracking-[0.2em]">CIPHER</span>
     </span>
   );
 }

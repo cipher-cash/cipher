@@ -33,7 +33,10 @@ export default function AssetsPage() {
   return (
     <div className="grid gap-4">
       <div>
-        <h1 className="font-display text-3xl font-bold tracking-tight">Asset registry</h1>
+        <p className="font-mono text-[11px] tracking-[0.2em] text-subtle uppercase">
+          <span className="text-accent">~</span>/app/assets
+        </p>
+        <h1 className="mt-1 font-display text-3xl font-bold tracking-tight">Asset registry</h1>
         <p className="mt-1 text-muted">
           Assets listed on-chain with their per-deposit and per-pool caps. Caps are an
           abuse-prevention control.

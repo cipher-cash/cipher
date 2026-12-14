@@ -18,9 +18,9 @@ export function ThemeToggle() {
         setTheme(next);
       }}
       aria-label={`Switch to ${next} theme`}
-      className="flex size-9 items-center justify-center rounded-full text-text/65 transition-colors hover:bg-text/10 hover:text-text"
+      className="flex size-9 items-center justify-center rounded-md text-text/65 transition-colors hover:bg-text/10 hover:text-text"
     >
-      {theme === "light" ? <Moon className="size-5" /> : <Sun className="size-5" />}
+      {theme === "light" ? <Moon className="size-4" /> : <Sun className="size-4" />}
     </button>
   );
 }

@@ -4,6 +4,7 @@ import type { Tone } from "@/components/Pill";
 export type Status = "Done" | "In progress" | "Specified" | "Planned";
 
 export const NAV_LINKS = [
+  { href: "#status", label: "Status" },
   { href: "#protocol", label: "Protocol" },
   { href: "#networks", label: "Networks" },
   { href: "#security", label: "Security" },

@@ -37,7 +37,10 @@ export default function Dashboard() {
   return (
     <div className="grid gap-4 xl:grid-cols-3">
       <div className="xl:col-span-3">
-        <h1 className="font-display text-3xl font-bold tracking-tight">Dashboard</h1>
+        <p className="font-mono text-[11px] tracking-[0.2em] text-subtle uppercase">
+          <span className="text-accent">~</span>/app
+        </p>
+        <h1 className="mt-1 font-display text-3xl font-bold tracking-tight">Dashboard</h1>
         <p className="mt-1 text-muted">
           Live, read-only view of your wallet and the CIPHER deployment on the selected network.
         </p>

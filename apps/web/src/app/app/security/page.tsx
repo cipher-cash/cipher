@@ -20,7 +20,10 @@ export default function SecurityPage() {
   return (
     <div className="grid gap-4">
       <div>
-        <h1 className="font-display text-3xl font-bold tracking-tight">Security center</h1>
+        <p className="font-mono text-[11px] tracking-[0.2em] text-subtle uppercase">
+          <span className="text-accent">~</span>/app/security
+        </p>
+        <h1 className="mt-1 font-display text-3xl font-bold tracking-tight">Security center</h1>
         <p className="mt-1 text-muted">
           What is protected, who holds which power, and what is not done yet.
         </p>

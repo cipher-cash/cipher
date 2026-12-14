@@ -37,15 +37,19 @@ export function NetworkMatrix() {
   const date = new Date(probedAt(env)).toISOString().slice(0, 10);
 
   return (
-    <div className="glass overflow-hidden rounded-[28px] text-left">
+    <div className="glass overflow-hidden rounded-md text-left">
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border px-5 py-4">
         <div className="flex items-center gap-2">
-          <span className="size-3 rounded-full bg-border-strong" />
-          <span className="size-3 rounded-full bg-border-strong" />
-          <span className="size-3 rounded-full bg-border-strong" />
-          <span className="ml-3 font-mono text-xs text-subtle">chain-config · compatibility</span>
+          <span className="led" aria-hidden="true" />
+          <span className="ml-1 font-mono text-xs text-subtle">
+            <span className="text-accent">$</span> chain-config probe --compat
+          </span>
         </div>
-        <div role="tablist" aria-label="Environment" className="flex rounded-full bg-text/5 p-1">
+        <div
+          role="tablist"
+          aria-label="Environment"
+          className="flex rounded-sm border border-border p-0.5"
+        >
           {(["testnet", "mainnet"] as const).map((e) => (
             <button
               key={e}
@@ -54,8 +58,8 @@ export function NetworkMatrix() {
               aria-selected={env === e}
               onClick={() => setEnv(e)}
               className={cn(
-                "h-8 rounded-full px-4 text-sm font-semibold capitalize transition-colors",
-                env === e ? "bg-text text-bg" : "text-text/60 hover:text-text",
+                "h-7 rounded-sm px-3 font-mono text-xs tracking-wider uppercase transition-colors",
+                env === e ? "bg-accent text-bg" : "text-muted hover:text-text",
               )}
             >
               {e}

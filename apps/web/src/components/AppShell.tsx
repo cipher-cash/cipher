@@ -32,12 +32,15 @@ const NAV = [
 export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   return (
-    <div className="mx-auto flex min-h-screen max-w-[1600px] gap-4 p-4">
-      <aside className="glass sticky top-4 hidden h-[calc(100vh-2rem)] w-60 shrink-0 flex-col rounded-[28px] p-4 lg:flex">
+    <div className="flex min-h-screen w-full gap-4 p-4 2xl:gap-6 2xl:p-6">
+      <aside className="glass sticky top-4 hidden h-[calc(100vh-2rem)] w-60 shrink-0 flex-col rounded-md p-4 lg:flex">
         <Link href="/" aria-label="CIPHER home" className="px-2 py-2">
           <Logo />
         </Link>
-        <nav aria-label="App" className="mt-6 flex flex-col gap-1">
+        <p className="mt-6 px-3 font-mono text-[10px] tracking-[0.2em] text-subtle uppercase">
+          Console
+        </p>
+        <nav aria-label="App" className="mt-2 flex flex-col gap-0.5">
           {NAV.map(({ href, label, icon: Icon }) => {
             const active = pathname === href;
             return (
@@ -46,8 +49,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 href={href}
                 aria-current={active ? "page" : undefined}
                 className={cn(
-                  "flex h-10 items-center gap-3 rounded-full px-3 text-sm font-semibold transition-colors",
-                  active ? "bg-text text-bg" : "text-text/65 hover:bg-text/10 hover:text-text",
+                  "relative flex h-9 items-center gap-3 rounded-sm px-3 font-mono text-xs tracking-wider uppercase transition-colors",
+                  active
+                    ? "bg-accent/10 text-accent before:absolute before:inset-y-1.5 before:left-0 before:w-0.5 before:bg-accent"
+                    : "text-muted hover:bg-text/5 hover:text-text",
                 )}
               >
                 <Icon className="size-4" aria-hidden="true" />
@@ -56,11 +61,16 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             );
           })}
         </nav>
-        <p className="mt-auto px-2 text-xs text-subtle">Pre-audit · testnet-first</p>
+        <div className="mt-auto rounded-sm border border-border p-3 font-mono text-[11px] leading-relaxed text-subtle">
+          <p className="flex items-center gap-2 text-muted">
+            <span className="led" aria-hidden="true" /> SEPOLIA TESTNET
+          </p>
+          <p className="mt-1">pre-audit · dev keys</p>
+        </div>
       </aside>
 
       <div className="flex min-w-0 flex-1 flex-col gap-4">
-        <header className="glass flex h-16 items-center justify-between gap-3 rounded-[28px] px-4">
+        <header className="glass flex h-14 items-center justify-between gap-3 rounded-md px-4">
           <Link href="/" className="lg:hidden" aria-label="CIPHER home">
             <Logo />
           </Link>
@@ -69,7 +79,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <Link
                 key={href}
                 href={href}
-                className="rounded-full px-2 py-1 text-xs font-semibold text-text/70 hover:bg-text/10"
+                className="rounded-sm px-2 py-1 font-mono text-[11px] tracking-wider text-muted uppercase hover:bg-text/10"
               >
                 {label}
               </Link>

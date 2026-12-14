@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { buttonClass } from "@/components/Button";
 import { Logo } from "@/components/Logo";
 
 export const metadata: Metadata = { title: "CIPHER — Documentation" };
@@ -15,11 +16,12 @@ const SECTIONS = [
     title: "SDK quickstart",
     code: `import { CipherClient } from "@cipher-protocol/sdk";
 
-const client = new CipherClient({ chainId: 84532 });
-if (!client.isDeployed()) {
-  // No deployment yet: the SDK throws NOT_DEPLOYED instead of inventing addresses.
+// Sepolia (11155111): addresses come from the generated deployment manifest.
+const client = new CipherClient({ chainId: 11155111 });
+if (client.isDeployed()) {
+  const status = await client.getProtocolStatus();
 }
-const status = await client.getProtocolStatus();`,
+// Chains without a manifest throw NOT_DEPLOYED instead of inventing addresses.`,
   },
   {
     id: "api",
@@ -39,38 +41,58 @@ GET /v1/pools/:chainId/:address/stats`,
 
 export default function DocsPage() {
   return (
-    <div className="mx-auto max-w-3xl px-4 py-10">
-      <Link href="/" aria-label="CIPHER home">
-        <Logo />
-      </Link>
-      <h1 className="mt-10 font-display text-5xl font-bold tracking-[-0.03em]">Documentation</h1>
-      <p className="mt-3 text-muted">
-        Full design documents live in the repository under <code className="font-mono">docs/</code>{" "}
-        and
-        <code className="font-mono"> circuits/specifications/</code>.
-      </p>
-      <nav aria-label="On this page" className="mt-8 flex flex-wrap gap-2">
-        {SECTIONS.map((s) => (
-          <a
-            key={s.id}
-            href={`#${s.id}`}
-            className="rounded-full border border-border px-3 py-1 text-sm hover:bg-text/10"
-          >
-            {s.title}
-          </a>
-        ))}
-      </nav>
-      {SECTIONS.map((s) => (
-        <section key={s.id} id={s.id} className="mt-12">
-          <h2 className="font-display text-2xl font-bold">{s.title}</h2>
-          {s.body && <p className="mt-3 text-muted">{s.body}</p>}
-          {s.code && (
-            <pre className="mt-4 overflow-x-auto rounded-2xl border border-border bg-surface p-4 font-mono text-xs leading-relaxed">
-              {s.code}
-            </pre>
-          )}
-        </section>
-      ))}
+    <div className="w-full px-4 py-8 md:px-10 2xl:px-16">
+      <header className="glass flex h-14 items-center justify-between rounded-md px-4">
+        <Link href="/" aria-label="CIPHER home">
+          <Logo />
+        </Link>
+        <Link href="/app" className={buttonClass("outline", "h-9")}>
+          Launch app
+        </Link>
+      </header>
+
+      <div className="mt-10 grid gap-10 lg:grid-cols-[240px_1fr] lg:gap-16">
+        <aside className="lg:sticky lg:top-8 lg:self-start">
+          <p className="font-mono text-[10px] tracking-[0.2em] text-subtle uppercase">Contents</p>
+          <nav aria-label="On this page" className="mt-3 flex flex-col border-l border-border">
+            {SECTIONS.map((s, i) => (
+              <a
+                key={s.id}
+                href={`#${s.id}`}
+                className="-ml-px border-l border-transparent px-4 py-1.5 font-mono text-xs tracking-wider text-muted uppercase hover:border-accent hover:text-accent"
+              >
+                <span className="text-subtle">{String(i + 1).padStart(2, "0")}</span> {s.title}
+              </a>
+            ))}
+          </nav>
+        </aside>
+
+        <article className="min-w-0 max-w-3xl">
+          <p className="font-mono text-xs tracking-[0.2em] text-accent uppercase">{"// docs"}</p>
+          <h1 className="mt-3 font-display text-5xl font-bold tracking-[-0.03em]">Documentation</h1>
+          <p className="mt-4 text-muted">
+            Full design documents live in the repository under{" "}
+            <code className="font-mono text-accent">docs/</code> and{" "}
+            <code className="font-mono text-accent">circuits/specifications/</code>.
+          </p>
+          {SECTIONS.map((s, i) => (
+            <section key={s.id} id={s.id} className="mt-14 border-t border-border pt-8">
+              <h2 className="flex items-baseline gap-3 font-display text-2xl font-bold">
+                <span className="font-mono text-sm text-accent">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                {s.title}
+              </h2>
+              {s.body && <p className="mt-3 leading-relaxed text-muted">{s.body}</p>}
+              {s.code && (
+                <pre className="ticks mt-4 overflow-x-auto rounded-md border border-border p-4 font-mono text-xs leading-relaxed">
+                  {s.code}
+                </pre>
+              )}
+            </section>
+          ))}
+        </article>
+      </div>
     </div>
   );
 }

@@ -9,9 +9,9 @@ import { DEFAULT_CHAIN_ID, wagmiConfig } from "@/lib/wagmi";
 import { readTheme, type Theme } from "@/lib/theme";
 
 const accent = {
-  accentColor: "oklch(70.8% 0.157 56.14)",
-  accentColorForeground: "#0c0c0b",
-  borderRadius: "large",
+  accentColor: "#dfd0b8",
+  accentColorForeground: "#222831",
+  borderRadius: "small",
 } as const;
 
 export function Providers({ children }: { children: React.ReactNode }) {

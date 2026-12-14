@@ -18,7 +18,7 @@ export function NetworkBanner() {
   return (
     <div
       role="alert"
-      className="flex flex-wrap items-center gap-3 rounded-[24px] border border-warning/40 bg-surface p-4 text-sm"
+      className="flex flex-wrap items-center gap-3 rounded-md border border-warning/40 bg-surface p-4 text-sm"
     >
       <TriangleAlert className="size-5 text-warning" aria-hidden="true" />
       <p className="flex-1">

@@ -21,7 +21,10 @@ export default function ActivityPage() {
   return (
     <div className="grid gap-4">
       <div>
-        <h1 className="font-display text-3xl font-bold tracking-tight">Transaction history</h1>
+        <p className="font-mono text-[11px] tracking-[0.2em] text-subtle uppercase">
+          <span className="text-accent">~</span>/app/activity
+        </p>
+        <h1 className="mt-1 font-display text-3xl font-bold tracking-tight">Transaction history</h1>
         <p className="mt-1 text-muted">
           Finalized pool events from the indexer. Pending transactions appear once final.
         </p>
