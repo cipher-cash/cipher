@@ -62,3 +62,17 @@ deployment path has not been built or tested.
 
 - Local anvil: full deploy + real deposit (`cast send`) — success; integration suites deploy fresh stacks per run.
 - Public testnets: **not deployed** — requires a funded deployer and role holders, which only the project owner can provide.
+
+## Web app hosting (ciphercash.finance)
+
+The web app runs on a shared VPS next to unrelated sites; nothing else on that host is modified.
+
+| Item        | Value                                                                                                                                                                       |
+| ----------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| URL         | https://ciphercash.finance (`www` redirects to apex; HTTP redirects to HTTPS)                                                                                               |
+| Process     | systemd `cipher-web.service`, user `cipher` (no login shell), `next start` on `127.0.0.1:3600`                                                                              |
+| Code        | `/opt/cipher/src` — a clone of `github.com/cipher-cash/cipher` `main`                                                                                                       |
+| TLS / proxy | Caddy site block between `# >>> cipher` and `# <<< cipher` in `/etc/caddy/Caddyfile` (backup taken before the edit); certificates are issued automatically by Let's Encrypt |
+| Access      | SSH key `~/.ssh/cipher_vps` (installed with `scripts/vps/install-key.ps1`); no password logins are used by tooling                                                          |
+
+Update to the latest pushed commit: `pwsh scripts/vps/update.ps1` (pull, install, build as `cipher`, restart, local health check).
