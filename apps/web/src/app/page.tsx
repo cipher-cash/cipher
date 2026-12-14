@@ -16,6 +16,7 @@ import {
 import { buttonClass } from "@/components/Button";
 import { GithubMark } from "@/components/GithubLink";
 import { ChainStrip } from "@/components/landing/ChainStrip";
+import { HeroOrbit } from "@/components/landing/HeroOrbit";
 import { StatusConsole } from "@/components/landing/StatusConsole";
 import { ZkPipeline } from "@/components/landing/ZkPipeline";
 import { Footer } from "@/components/Footer";
@@ -49,6 +50,25 @@ const MAINNET_VERIFIED = VERIFIER_PROBES.mainnet.reports.filter(
 ).length;
 const SEPOLIA_CONTRACTS = Object.keys(getDeployment(11155111).contracts).length;
 const CUSTOM_VM = NETWORKS.filter((n) => n.features.execution === "custom-vm").length;
+
+const HOW_IT_WORKS = [
+  {
+    title: "Deposit",
+    body: "Funds enter a capped, screened pool as a Poseidon commitment. Only you hold the note that opens it.",
+  },
+  {
+    title: "Prove",
+    body: "Your device builds a Groth16 proof: the note is in the pool's Merkle tree and its deposit is in an approved association set.",
+  },
+  {
+    title: "Verify on-chain",
+    body: "The pool's verifier checks the proof and the nullifier. Nothing links the withdrawal to the deposit.",
+  },
+  {
+    title: "Withdraw — or ragequit",
+    body: "Withdraw any amount and keep a change note. If your deposit is excluded, ragequit returns it publicly to you.",
+  },
+] as const;
 
 const WRAP = "w-full px-5 md:px-10 2xl:px-16";
 
@@ -143,7 +163,7 @@ export default function Home() {
                 ))}
               </dl>
             </div>
-            <ZkPipeline />
+            <HeroOrbit />
           </div>
         </section>
 
@@ -170,7 +190,23 @@ export default function Home() {
             title="Confidential by default. Accountable by design."
             lead="Every capability ships with its specification, its limits and its status. Nothing here is live until it is tested, reviewed and deployed."
           />
-          <div className="mt-12 grid gap-px overflow-hidden rounded-md border border-border bg-border md:grid-cols-2 2xl:grid-cols-4">
+          <div className="mt-12 grid items-center gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-14">
+            <ZkPipeline />
+            <ol className="space-y-6">
+              {HOW_IT_WORKS.map((step, i) => (
+                <li key={step.title} className="flex gap-4">
+                  <span className="flex size-9 shrink-0 items-center justify-center rounded-sm border border-accent/40 bg-accent-soft font-mono text-xs text-accent">
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+                  <div>
+                    <h3 className="font-display text-xl font-bold tracking-tight">{step.title}</h3>
+                    <p className="mt-1 text-muted">{step.body}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
+          <div className="mt-16 grid gap-px overflow-hidden rounded-md border border-border bg-border md:grid-cols-2 2xl:grid-cols-4">
             {FEATURES.map((f, i) => {
               const Icon = FEATURE_ICONS[i] ?? Layers;
               return (

@@ -184,6 +184,24 @@ body::after {
   }
 }
 
+/* Hero orbit rings and floating cards. */
+.orbit-spin {
+  animation: orbit-spin var(--spin-duration, 60s) linear infinite;
+}
+@keyframes orbit-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.float-card {
+  animation: float-card 7s ease-in-out infinite;
+}
+@keyframes float-card {
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
 /* Network logo marquee (duplicated list scrolls by exactly half its width). */
 .chain-track {
   animation: chain-scroll 40s linear infinite;
@@ -217,7 +235,9 @@ details > summary::-webkit-details-marker {
   .led,
   .caret::after,
   .trace-pulse,
-  .chain-track {
+  .chain-track,
+  .orbit-spin,
+  .float-card {
     animation: none !important;
   }
   .chain-track {
