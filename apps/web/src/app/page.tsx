@@ -13,6 +13,7 @@ import {
   Users,
 } from "lucide-react";
 import { buttonClass } from "@/components/Button";
+import { GithubMark } from "@/components/GithubLink";
 import { StatusConsole } from "@/components/landing/StatusConsole";
 import { ZkPipeline } from "@/components/landing/ZkPipeline";
 import { Logo } from "@/components/Logo";
@@ -24,6 +25,7 @@ import {
   FEATURES,
   NAV_LINKS,
   PHASES,
+  REPO_URL,
   SECURITY_POINTS,
   SMALL_FEATURES,
   type Status,
@@ -106,6 +108,14 @@ export default function Home() {
                 </a>
                 <a href="/docs" className={buttonClass("outline", "h-11 px-5")}>
                   Read the spec
+                </a>
+                <a
+                  href={REPO_URL}
+                  target="_blank"
+                  rel="noreferrer"
+                  className={buttonClass("ghost", "h-11 px-4")}
+                >
+                  <GithubMark className="size-4" /> Source
                 </a>
               </div>
               <dl className="mt-14 grid max-w-xl grid-cols-2 2xl:max-w-2xl border-t border-l border-border sm:grid-cols-4">
@@ -334,6 +344,16 @@ export default function Home() {
                       </a>
                     </li>
                   ))}
+                  <li>
+                    <a
+                      href={REPO_URL}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-1.5 hover:text-accent"
+                    >
+                      <GithubMark className="size-3.5" /> GitHub
+                    </a>
+                  </li>
                 </ul>
               </div>
               <div>
@@ -353,7 +373,12 @@ export default function Home() {
             CIPHER
           </p>
           <div className="mt-8 flex flex-col justify-between gap-2 font-mono text-[11px] tracking-wider text-subtle uppercase sm:flex-row">
-            <p>© 2026 CIPHER Protocol contributors</p>
+            <p>
+              © 2026 CIPHER Protocol contributors ·{" "}
+              <a href={REPO_URL} target="_blank" rel="noreferrer" className="hover:text-accent">
+                cipher-cash/cipher
+              </a>
+            </p>
             <p>Pre-audit software · Do not use with real funds</p>
           </div>
         </div>

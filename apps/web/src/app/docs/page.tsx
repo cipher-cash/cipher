@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { buttonClass } from "@/components/Button";
+import { GithubMark } from "@/components/GithubLink";
+import { REPO_URL } from "@/lib/content";
 import { Logo } from "@/components/Logo";
 
 export const metadata: Metadata = { title: "CIPHER — Documentation" };
@@ -46,9 +48,19 @@ export default function DocsPage() {
         <Link href="/" aria-label="CIPHER home">
           <Logo />
         </Link>
-        <Link href="/app" className={buttonClass("outline", "h-9")}>
-          Launch app
-        </Link>
+        <div className="flex items-center gap-2">
+          <a
+            href={REPO_URL}
+            target="_blank"
+            rel="noreferrer"
+            className={buttonClass("ghost", "h-9")}
+          >
+            <GithubMark className="size-4" /> GitHub
+          </a>
+          <Link href="/app" className={buttonClass("outline", "h-9")}>
+            Launch app
+          </Link>
+        </div>
       </header>
 
       <div className="mt-10 grid gap-10 lg:grid-cols-[240px_1fr] lg:gap-16">

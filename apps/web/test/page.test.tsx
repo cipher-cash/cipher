@@ -19,4 +19,13 @@ describe("landing page", () => {
     expect(within(table).getAllByText("Not deployed")).toHaveLength(11);
     expect(within(table).getAllByText("Testnet deployed")).toHaveLength(1);
   });
+
+  it("links to the source repository on GitHub", () => {
+    render(<Home />);
+    const links = screen
+      .getAllByRole("link")
+      .filter((a) => a.getAttribute("href") === "https://github.com/cipher-cash/cipher");
+    expect(links.length).toBeGreaterThanOrEqual(3);
+    for (const a of links) expect(a.getAttribute("rel")).toContain("noreferrer");
+  });
 });

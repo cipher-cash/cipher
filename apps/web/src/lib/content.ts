@@ -3,6 +3,9 @@ import type { Tone } from "@/components/Pill";
 /** Status labels must match the repository state documented in docs/ROADMAP.md. */
 export type Status = "Done" | "In progress" | "Specified" | "Planned";
 
+/** Public source repository. */
+export const REPO_URL = "https://github.com/cipher-cash/cipher";
+
 export const NAV_LINKS = [
   { href: "#status", label: "Status" },
   { href: "#protocol", label: "Protocol" },
