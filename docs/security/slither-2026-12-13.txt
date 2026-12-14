@@ -1,0 +1,13 @@
+'forge clean' running (wd: D:\tornado)
+'forge config --json' running
+'forge build --build-info --skip ./contracts/test/** ./scripts/foundry/** --force' running (wd: D:\tornado)
+
+EmergencyPauseManager.pauseDeposits(uint64,bytes32) (contracts/core/EmergencyPauseManager.sol#32-45) uses timestamp for comparisons
+	Dangerous comparisons:
+	- now_ < until (contracts/core/EmergencyPauseManager.sol#39)
+	- until != 0 && now_ < until + PAUSE_COOLDOWN (contracts/core/EmergencyPauseManager.sol#41)
+EmergencyPauseManager.isDepositPaused() (contracts/core/EmergencyPauseManager.sol#54-57) uses timestamp for comparisons
+	Dangerous comparisons:
+	- _now() < pausedUntil (contracts/core/EmergencyPauseManager.sol#56)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#block-timestamp
+. analyzed (41 contracts with 75 detectors), 2 result(s) found

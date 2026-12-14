@@ -1,0 +1,25 @@
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+
+# Foundry
+cache/
+forge-out/
+# Foundry broadcast logs are local; reviewed manifests in deployments/ are the source of truth.
+broadcast/
+lcov.info
+
+# Circuits (large / secret-bearing build outputs; publish only reviewed artifacts)
+circuits/build/
+*.ptau
+*.zkey
+!circuits/artifacts/**/*.zkey
+
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+node_modules
+.next
+dist
+coverage
+pnpm-lock.yaml
+cache
+forge-out
+broadcast
+*.sol
+deployments/output
+circuits/build
+circuits/artifacts

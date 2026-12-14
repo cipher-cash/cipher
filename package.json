@@ -1,0 +1,38 @@
+{
+  "name": "cipher-protocol",
+  "private": true,
+  "description": "CIPHER Protocol — Universal EVM Privacy Infrastructure (pre-audit, testnet-only).",
+  "license": "UNLICENSED",
+  "packageManager": "pnpm@11.13.1",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev:web": "pnpm --filter @cipher-protocol/web dev",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "test:integration": "pnpm -r --workspace-concurrency=1 --if-present test:integration",
+    "test:circuits": "pnpm --filter @cipher-protocol/crypto test:circuits",
+    "test:contracts": "forge test",
+    "test:zk": "node scripts/forge-zk.mjs",
+    "build:contracts": "forge build && node packages/sdk/scripts/export-abis.mjs",
+    "build:circuits": "node circuits/scripts/compile.mjs",
+    "setup:circuits:dev": "node circuits/scripts/dev-setup.mjs",
+    "probe:chains": "pnpm --filter @cipher-protocol/chain-config probe",
+    "probe:verifier": "node scripts/verifier-probe.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@openzeppelin/contracts": "5.6.1",
+    "circomlib": "2.0.5",
+    "forge-std": "github:foundry-rs/forge-std#v1.18.0",
+    "poseidon-solidity": "0.0.5",
+    "prettier": "3.10.2",
+    "snarkjs": "0.7.6",
+    "typescript": "5.9.3",
+    "viem": "2.58.13"
+  }
+}

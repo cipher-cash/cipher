@@ -1,0 +1,37 @@
+{
+  "name": "@cipher-protocol/crypto",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Poseidon, Merkle tree, note and proof-input helpers matching circuits/specifications/SPEC.md.",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --exclude \"test/circuits/**\"",
+    "test:circuits": "vitest run test/circuits"
+  },
+  "dependencies": {
+    "poseidon-lite": "0.3.0",
+    "viem": "2.58.13"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "circomlibjs": "0.1.7",
+    "snarkjs": "0.7.6",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  }
+}

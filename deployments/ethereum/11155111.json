@@ -1,0 +1,19 @@
+{
+  "chainId": 11155111,
+  "status": "testnet-deployed",
+  "contracts": {
+    "AccessControlManager": "0xcc2983B02cf5d77944ECd59b18bDcD2C70A2a89C",
+    "AssetRegistry": "0x7197b4b8B2f48699073d9E69f4c4cC90f82516bF",
+    "CommitmentVerifier": "0x26564999c5633Fcb29D6Cc3a8544ABE102B98d31",
+    "CompliancePolicyManager": "0xb4Cb844F420E9e75F6401Bad1a6754570C257E23",
+    "EmergencyPauseManager": "0x73C286a34f4aFB24e67bDC57714583358657db19",
+    "FeeManager": "0x483c4Eb828B473eDc4bE3A428e56Ea42D0aC269b",
+    "NetworkRegistry": "0x49529C5b4805ec31f974544228FBE57718FF7C54",
+    "NullifierRegistry": "0xc68bd29A082E07248E84376dC5eedeE581EF121F",
+    "PrivacyPool.NATIVE": "0x7f3B1d15f717F96258Bf065519AA62E5dd0B394d",
+    "ProtocolRegistry": "0x13500d7DaE287C75568E774884CBf397844E9864",
+    "VerifierRegistry": "0xe927b1AA2ED048aD2275475506ceF1D3a73169df",
+    "WithdrawVerifier": "0x13234c977ECD7b0F3A66dF80542337EC84B7D739"
+  },
+  "deployedAtBlock": 12332396
+}
