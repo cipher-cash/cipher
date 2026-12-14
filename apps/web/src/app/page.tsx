@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import { buttonClass } from "@/components/Button";
 import { GithubMark } from "@/components/GithubLink";
+import { ChainStrip } from "@/components/landing/ChainStrip";
 import { StatusConsole } from "@/components/landing/StatusConsole";
 import { ZkPipeline } from "@/components/landing/ZkPipeline";
 import { Logo } from "@/components/Logo";
@@ -137,6 +138,8 @@ export default function Home() {
             <ZkPipeline />
           </div>
         </section>
+
+        <ChainStrip />
 
         {/* Live status */}
         <section id="status" className={WRAP}>

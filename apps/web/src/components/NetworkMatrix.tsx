@@ -5,6 +5,7 @@ import { Check, CircleAlert, Minus, X } from "lucide-react";
 import { useMemo, useState } from "react";
 import { cn } from "@/lib/cn";
 import { buildMatrixRows, probedAt, type MatrixRow } from "@/lib/networks";
+import { ChainIcon } from "./ChainIcon";
 import { Pill } from "./Pill";
 
 const EXECUTION_LABEL: Record<MatrixRow["execution"], string> = {
@@ -102,7 +103,10 @@ export function NetworkMatrix() {
             {rows.map((r) => (
               <tr key={r.key} className="border-t border-border/70 hover:bg-text/[0.03]">
                 <th scope="row" className="px-5 py-3 text-left font-semibold">
-                  {r.name}
+                  <span className="inline-flex items-center gap-2.5">
+                    <ChainIcon network={r.key} name={r.name} />
+                    {r.name}
+                  </span>
                   {r.probeSummary === "unreachable" && (
                     <span className="block text-xs font-normal text-warning" title={r.probeDetail}>
                       Probe failed: {r.probeDetail ?? "no data"}

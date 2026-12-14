@@ -4,11 +4,13 @@ import type { Loadable } from "@/lib/protocol";
 
 export function Card({
   title,
+  icon,
   action,
   children,
   className,
 }: {
   title?: string;
+  icon?: React.ReactNode;
   action?: React.ReactNode;
   children: React.ReactNode;
   className?: string;
@@ -18,7 +20,8 @@ export function Card({
       {(title || action) && (
         <header className="mb-4 flex items-center justify-between gap-3">
           {title && (
-            <h2 className="font-mono text-xs font-semibold tracking-widest text-subtle uppercase">
+            <h2 className="flex items-center gap-2 font-mono text-xs font-semibold tracking-widest text-subtle uppercase">
+              {icon}
               <span className="text-accent">{"// "}</span>
               {title}
             </h2>

@@ -1,4 +1,5 @@
 import { NETWORKS, getDeployment } from "@cipher-protocol/chain-config";
+import { ChainIcon } from "@/components/ChainIcon";
 import { NetworkMatrix } from "@/components/NetworkMatrix";
 import { Pill } from "@/components/Pill";
 import { Card } from "@/components/ui";
@@ -23,6 +24,7 @@ export default function NetworksPage() {
             <Card
               key={n.key}
               title={n.displayName}
+              icon={<ChainIcon network={n.key} name={n.displayName} />}
               action={<Pill>{getDeployment(n.testnet.chainId).status}</Pill>}
             >
               <dl className="space-y-1 text-sm">

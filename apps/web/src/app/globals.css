@@ -213,6 +213,19 @@ body::after {
   }
 }
 
+/* Network logo marquee (duplicated list scrolls by exactly half its width). */
+.chain-track {
+  animation: chain-scroll 40s linear infinite;
+}
+.chain-marquee:hover .chain-track {
+  animation-play-state: paused;
+}
+@keyframes chain-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
 details > summary {
   list-style: none;
 }
@@ -232,7 +245,16 @@ details > summary::-webkit-details-marker {
   }
   .led,
   .caret::after,
-  .trace-pulse {
+  .trace-pulse,
+  .chain-track {
     animation: none !important;
+  }
+  .chain-track {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: auto;
+  }
+  .chain-track > [aria-hidden="true"] {
+    display: none;
   }
 }

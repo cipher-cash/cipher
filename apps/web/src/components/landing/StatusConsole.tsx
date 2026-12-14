@@ -1,5 +1,6 @@
 import { VERIFIER_PROBES, findChain, getDeployment } from "@cipher-protocol/chain-config";
 import { ArrowUpRight } from "lucide-react";
+import { ChainIcon } from "@/components/ChainIcon";
 
 const SEPOLIA = 11155111;
 const short = (a?: string) => (a ? `${a.slice(0, 8)}…${a.slice(-6)}` : "—");
@@ -16,6 +17,7 @@ export function StatusConsole() {
   const gas = probes.reports
     .filter((r) => r.outcome === "verified" && r.estimatedGas)
     .map((r) => ({
+      key: r.network,
       name: findChain(r.chainId)?.network.displayName ?? r.network,
       gas: Number(r.estimatedGas),
     }))
@@ -75,8 +77,11 @@ export function StatusConsole() {
             </p>
             <ul className="mt-3 space-y-1.5 font-mono text-xs">
               {gas.map((g) => (
-                <li key={g.name} className="grid grid-cols-[110px_1fr_56px] items-center gap-3">
-                  <span className="truncate text-muted">{g.name}</span>
+                <li key={g.name} className="grid grid-cols-[150px_1fr_56px] items-center gap-3">
+                  <span className="flex min-w-0 items-center gap-2 text-muted">
+                    <ChainIcon network={g.key} name={g.name} className="size-4" />
+                    <span className="truncate">{g.name}</span>
+                  </span>
                   <span className="h-2 rounded-sm bg-border">
                     <span
                       className="block h-full rounded-sm bg-accent shadow-[0_0_10px_var(--glow)]"
