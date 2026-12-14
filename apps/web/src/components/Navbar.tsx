@@ -4,7 +4,7 @@ import { Menu, X } from "lucide-react";
 import { useState } from "react";
 import { NAV_LINKS } from "@/lib/content";
 import { buttonClass } from "./Button";
-import { GithubIconLink } from "./GithubLink";
+import { GithubIconLink, XIconLink } from "./GithubLink";
 import { Logo } from "./Logo";
 
 export function Navbar() {
@@ -34,6 +34,7 @@ export function Navbar() {
               <span className="led" aria-hidden="true" />
               Sepolia
             </span>
+            <XIconLink />
             <GithubIconLink />
             <a href="/app" className={buttonClass("primary", "hidden h-9 sm:inline-flex")}>
               Launch app

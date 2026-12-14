@@ -1,4 +1,4 @@
-import { REPO_URL } from "@/lib/content";
+import { REPO_URL, X_HANDLE, X_URL } from "@/lib/content";
 import { cn } from "@/lib/cn";
 
 /** GitHub mark (Octicons `mark-github`, MIT licence). */
@@ -25,6 +25,34 @@ export function GithubIconLink({ className }: { className?: string }) {
       )}
     >
       <GithubMark className="size-4" />
+    </a>
+  );
+}
+
+/** X logo (Simple Icons `x`, CC0 data). */
+export function XMark({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" className={className} fill="currentColor">
+      <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" />
+    </svg>
+  );
+}
+
+/** Icon-only link to the official X account (opens in a new tab). */
+export function XIconLink({ className }: { className?: string }) {
+  return (
+    <a
+      href={X_URL}
+      target="_blank"
+      rel="noreferrer"
+      aria-label={`CIPHER on X (@${X_HANDLE})`}
+      title={`@${X_HANDLE} on X`}
+      className={cn(
+        "flex size-9 items-center justify-center rounded-md text-text/65 transition-colors hover:bg-text/10 hover:text-text",
+        className,
+      )}
+    >
+      <XMark className="size-3.5" />
     </a>
   );
 }

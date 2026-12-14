@@ -7,6 +7,13 @@
   <img alt="Network: Sepolia testnet" src="https://img.shields.io/badge/network-sepolia%20testnet-948979?style=flat-square&labelColor=222831" />
   <img alt="Proofs: Groth16 BN254" src="https://img.shields.io/badge/proofs-groth16%20%C2%B7%20bn254-dfd0b8?style=flat-square&labelColor=222831" />
   <img alt="Solidity 0.8.28" src="https://img.shields.io/badge/solidity-0.8.28-393e46?style=flat-square&labelColor=222831" />
+  <a href="https://x.com/ciphercash_fi"><img alt="X @ciphercash_fi" src="https://img.shields.io/badge/@ciphercash__fi-follow-dfd0b8?style=flat-square&logo=x&logoColor=dfd0b8&labelColor=222831" /></a>
+</p>
+
+<p align="center">
+  <a href="https://ciphercash.finance">Website</a> ·
+  <a href="https://ciphercash.finance/docs">Docs</a> ·
+  <a href="https://x.com/ciphercash_fi">X (Twitter)</a>
 </p>
 
 # CIPHER Protocol

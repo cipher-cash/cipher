@@ -28,4 +28,13 @@ describe("landing page", () => {
     expect(links.length).toBeGreaterThanOrEqual(3);
     for (const a of links) expect(a.getAttribute("rel")).toContain("noreferrer");
   });
+
+  it("links to the official X account", () => {
+    render(<Home />);
+    const links = screen
+      .getAllByRole("link")
+      .filter((a) => a.getAttribute("href") === "https://x.com/ciphercash_fi");
+    expect(links.length).toBeGreaterThanOrEqual(2);
+    for (const a of links) expect(a.getAttribute("rel")).toContain("noreferrer");
+  });
 });

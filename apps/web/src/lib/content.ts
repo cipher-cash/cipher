@@ -6,6 +6,10 @@ export type Status = "Done" | "In progress" | "Specified" | "Planned";
 /** Public source repository. */
 export const REPO_URL = "https://github.com/cipher-cash/cipher";
 
+/** Official X (Twitter) account. */
+export const X_HANDLE = "ciphercash_fi";
+export const X_URL = `https://x.com/${X_HANDLE}`;
+
 export const NAV_LINKS = [
   { href: "#status", label: "Status" },
   { href: "#protocol", label: "Protocol" },

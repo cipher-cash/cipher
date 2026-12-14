@@ -2,9 +2,9 @@ import { NETWORKS, getDeployment } from "@cipher-protocol/chain-config";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { buttonClass } from "./Button";
 import { ChainIcon } from "./ChainIcon";
-import { GithubMark } from "./GithubLink";
+import { GithubMark, XMark } from "./GithubLink";
 import { Logo } from "./Logo";
-import { REPO_URL } from "@/lib/content";
+import { REPO_URL, X_HANDLE, X_URL } from "@/lib/content";
 
 const SEPOLIA = 11155111;
 const blob = (path: string) => `${REPO_URL}/blob/main/${path}`;
@@ -49,6 +49,7 @@ const COLUMNS: { title: string; links: FooterLink[] }[] = [
       { label: "Chain compatibility", href: blob("docs/CHAIN_COMPATIBILITY.md"), external: true },
       { label: "Deployment runbook", href: blob("docs/DEPLOYMENT.md"), external: true },
       { label: "Design system", href: blob("docs/DESIGN_SYSTEM.md"), external: true },
+      { label: `X · @${X_HANDLE}`, href: X_URL, external: true },
       { label: "Launch app", href: "/app" },
     ],
   },
@@ -155,6 +156,15 @@ export function Footer() {
               className="flex size-9 items-center justify-center rounded-md border border-border text-muted transition-colors hover:border-accent hover:text-accent"
             >
               <GithubMark className="size-4" />
+            </a>
+            <a
+              href={X_URL}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={`CIPHER on X (@${X_HANDLE})`}
+              className="flex size-9 items-center justify-center rounded-md border border-border text-muted transition-colors hover:border-accent hover:text-accent"
+            >
+              <XMark className="size-3.5" />
             </a>
           </div>
         </div>

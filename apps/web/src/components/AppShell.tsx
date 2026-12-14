@@ -14,7 +14,7 @@ import {
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { cn } from "@/lib/cn";
-import { GithubIconLink } from "./GithubLink";
+import { GithubIconLink, XIconLink } from "./GithubLink";
 import { Logo } from "./Logo";
 import { NetworkBanner } from "./NetworkBanner";
 
@@ -86,6 +86,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             ))}
           </nav>
           <div className="ml-auto flex items-center gap-2">
+            <XIconLink />
             <GithubIconLink />
             <ConnectButton chainStatus="icon" showBalance={false} accountStatus="address" />
           </div>
