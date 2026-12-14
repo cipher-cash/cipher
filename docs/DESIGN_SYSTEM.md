@@ -25,9 +25,9 @@ Palette chosen by the product owner (2026-12-14):
 
 ## Logo
 
-"Keyhole" (markfolio concept 3, chosen 2026-12-14): a solid disc with a keyhole cut from it — privacy
-that only the key holder opens. Constructed on a 100-unit grid (disc r40, keyhole head 20×20, stem 10
-wide), fills only, so it takes `currentColor` (`text-accent` in the UI). Sources:
+"Fingerprint C" (chosen 2026-12-14, after Keyhole and Monogram were dropped): five concentric C-arcs
+(r 9–41, stroke 5, round caps, openings narrowing outward) around a dot — an identity that is never
+fully revealed. Strokes only, so it takes `currentColor` (`text-accent` in the UI). Sources:
 
 - `apps/web/src/components/Logo.tsx` — inline mark + mono wordmark (navbar, app sidebar, docs, footer)
 - `apps/web/src/app/icon.svg` — favicon (cream mark on `#222831`)

@@ -83,7 +83,7 @@ function FloatCard({
 }
 
 /**
- * Hero visual: the Keyhole mark at the centre of two slowly rotating rings carrying every target
+ * Hero visual: the CIPHER mark at the centre of two slowly rotating rings carrying every target
  * network, with floating cards whose figures come from recorded probe evidence and the Sepolia
  * deployment parameters. Decorative motion stops under prefers-reduced-motion.
  */
@@ -130,7 +130,7 @@ export function HeroOrbit() {
 
       {/* centre mark */}
       <div className="absolute inset-[34%] z-[5] flex items-center justify-center rounded-full border border-accent/30 bg-surface/80 shadow-[0_0_80px_-10px_var(--glow)] backdrop-blur">
-        <LogoMark className="size-[70%] text-accent drop-shadow-[0_8px_24px_rgb(0_0_0/0.5)]" />
+        <LogoMark className="size-[66%] text-accent drop-shadow-[0_8px_24px_rgb(0_0_0/0.5)]" />
       </div>
 
       {/* floating evidence cards */}

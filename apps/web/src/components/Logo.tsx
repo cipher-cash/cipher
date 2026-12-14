@@ -1,15 +1,18 @@
 /**
- * CIPHER mark ("Keyhole", markfolio concept 3): a solid disc with a keyhole cut from it — privacy
- * that only the key holder opens. Built on a 100-unit grid; fills only, so it follows currentColor.
+ * CIPHER mark ("Fingerprint C", chosen 2026-12-14): five concentric C-arcs around a dot — an
+ * identity that is never fully revealed. 100-unit grid, round-capped strokes in currentColor.
  */
 export function LogoMark({ className }: { className?: string }) {
   return (
-    <svg viewBox="10 10 80 80" aria-hidden="true" className={className}>
+    <svg viewBox="5 5 90 90" aria-hidden="true" className={className}>
       <path
-        fill="currentColor"
-        fillRule="evenodd"
-        d="M50 10A40 40 0 1 1 50 90A40 40 0 1 1 50 10Z M40 30H60V50H55V70H45V50H40Z"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth={5}
+        strokeLinecap="round"
+        d="M54.50 57.79A9 9 0 1 1 54.50 42.21 M61.38 62.63A17 17 0 1 1 61.38 37.37 M69.15 66.07A25 25 0 1 1 69.70 34.61 M77.36 68.45A33 33 0 1 1 78.58 33.50 M85.51 70.50A41 41 0 1 1 87.16 32.67"
       />
+      <circle cx="50" cy="50" r="3.5" fill="currentColor" />
     </svg>
   );
 }
