@@ -1,7 +1,7 @@
 import { NETWORKS } from "@cipher-protocol/chain-config";
 import { ChainIcon } from "@/components/ChainIcon";
 
-/** Scrolling strip of the twelve target networks (static and wrapped under reduced motion). */
+/** Scrolling strip of every target network (static and wrapped under reduced motion). */
 export function ChainStrip() {
   const nets = [...NETWORKS].sort((a, b) => a.rolloutPriority - b.rolloutPriority);
   const item = (n: (typeof nets)[number], dup: boolean) => (

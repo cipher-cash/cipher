@@ -15,8 +15,8 @@ describe("landing page", () => {
   it("renders the compatibility table with every network", () => {
     render(<Home />);
     const table = screen.getByRole("table");
-    expect(within(table).getAllByRole("row")).toHaveLength(13);
-    expect(within(table).getAllByText("Not deployed")).toHaveLength(11);
+    expect(within(table).getAllByRole("row")).toHaveLength(27);
+    expect(within(table).getAllByText("Not deployed")).toHaveLength(25);
     expect(within(table).getAllByText("Testnet deployed")).toHaveLength(1);
   });
 

@@ -28,7 +28,7 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [circuits/specifications/SP
 | ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
 | `contracts/`                        | ✅ 10 contracts + generated Groth16 verifiers; 58 unit/fuzz/invariant + 11 ZK end-to-end tests                             |
 | `circuits/`                         | ✅ withdraw (~24k constraints) and commitment circuits; 15 soundness tests; **dev keys only**                              |
-| `packages/chain-config`             | ✅ 12 networks / 24 chain ids, on-chain compatibility + verifier probes                                                    |
+| `packages/chain-config`             | ✅ 26 networks / 52 chain ids, on-chain compatibility + verifier probes                                                    |
 | `packages/crypto`                   | ✅ Poseidon, Merkle, notes, circuit inputs; cross-checked vs circomlibjs and Solidity                                      |
 | `packages/sdk`                      | ✅ typed read-only SDK, error decoding, anvil integration tests                                                            |
 | `services/{indexer,api,monitoring}` | ✅ finalized-only indexer (Postgres), rate-limited read API, alerting                                                      |

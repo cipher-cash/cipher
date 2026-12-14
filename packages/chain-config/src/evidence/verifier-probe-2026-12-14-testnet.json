@@ -1,0 +1,209 @@
+{
+  "probedAt": "2026-12-14T03:20:03.159Z",
+  "environment": "testnet",
+  "circuit": "withdraw (dev keys)",
+  "reports": [
+    {
+      "network": "ethereum",
+      "chainId": 11155111,
+      "outcome": "verified",
+      "validProof": true,
+      "tamperedProof": false,
+      "estimatedGas": "246746"
+    },
+    {
+      "network": "base",
+      "chainId": 84532,
+      "outcome": "verified",
+      "validProof": true,
+      "tamperedProof": false,
+      "estimatedGas": "252794"
+    },
+    {
+      "network": "arbitrum",
+      "chainId": 421614,
+      "outcome": "verified",
+      "validProof": true,
+      "tamperedProof": false,
+      "estimatedGas": "534697"
+    },
+    {
+      "network": "optimism",
+      "chainId": 11155420,
+      "outcome": "verified",
+      "validProof": true,
+      "tamperedProof": false,
+      "estimatedGas": "252794"
+    },
+    {
+      "network": "polygon",
+      "chainId": 80002,
+      "outcome": "verified",
+      "validProof": true,
+      "tamperedProof": false,
+      "estimatedGas": "386285"
+    },
+    {
+      "network": "bnb",
+      "chainId": 97,
+      "outcome": "verified",
+      "validProof": true,
+      "tamperedProof": false,
+      "estimatedGas": "252794"
+    },
+    {
+      "network": "avalanche",
+      "chainId": 43113,
+      "outcome": "verified",
+      "validProof": true,
+      "tamperedProof": false,
+      "estimatedGas": "252794"
+    },
+    {
+      "network": "linea",
+      "chainId": 59141,
+      "outcome": "verified",
+      "validProof": true,
+      "tamperedProof": false,
+      "estimatedGas": "252794"
+    },
+    {
+      "network": "scroll",
+      "chainId": 534351,
+      "outcome": "error",
+      "detail": "HTTP request failed."
+    },
+    {
+      "network": "mantle",
+      "chainId": 5003,
+      "outcome": "verified",
+      "validProof": true,
+      "tamperedProof": false,
+      "estimatedGas": "252794"
+    },
+    {
+      "network": "robinhood",
+      "chainId": 46630,
+      "outcome": "verified",
+      "validProof": true,
+      "tamperedProof": false,
+      "estimatedGas": "449611"
+    },
+    {
+      "network": "zksync",
+      "chainId": 300,
+      "outcome": "error",
+      "detail": "RPC reported chain 312"
+    },
+    {
+      "network": "unichain",
+      "chainId": 1301,
+      "outcome": "verified",
+      "validProof": true,
+      "tamperedProof": false,
+      "estimatedGas": "252794"
+    },
+    {
+      "network": "ink",
+      "chainId": 763373,
+      "outcome": "verified",
+      "validProof": true,
+      "tamperedProof": false,
+      "estimatedGas": "252794"
+    },
+    {
+      "network": "zora",
+      "chainId": 999999999,
+      "outcome": "verified",
+      "validProof": true,
+      "tamperedProof": false,
+      "estimatedGas": "252794"
+    },
+    {
+      "network": "blast",
+      "chainId": 168587773,
+      "outcome": "error",
+      "detail": "HTTP request failed."
+    },
+    {
+      "network": "celo",
+      "chainId": 11142220,
+      "outcome": "verified",
+      "validProof": true,
+      "tamperedProof": false,
+      "estimatedGas": "252794"
+    },
+    {
+      "network": "manta",
+      "chainId": 3441006,
+      "outcome": "verified",
+      "validProof": true,
+      "tamperedProof": false,
+      "estimatedGas": "252794"
+    },
+    {
+      "network": "apechain",
+      "chainId": 33111,
+      "outcome": "verified",
+      "validProof": true,
+      "tamperedProof": false,
+      "estimatedGas": "252794"
+    },
+    {
+      "network": "gnosis",
+      "chainId": 10200,
+      "outcome": "verified",
+      "validProof": true,
+      "tamperedProof": false,
+      "estimatedGas": "252794"
+    },
+    {
+      "network": "berachain",
+      "chainId": 80069,
+      "outcome": "verified",
+      "validProof": true,
+      "tamperedProof": false,
+      "estimatedGas": "252794"
+    },
+    {
+      "network": "monad",
+      "chainId": 10143,
+      "outcome": "verified",
+      "validProof": true,
+      "tamperedProof": false,
+      "estimatedGas": "1128497"
+    },
+    {
+      "network": "hyperevm",
+      "chainId": 998,
+      "outcome": "verified",
+      "validProof": true,
+      "tamperedProof": false,
+      "estimatedGas": "2229458"
+    },
+    {
+      "network": "kaia",
+      "chainId": 1001,
+      "outcome": "verified",
+      "validProof": true,
+      "tamperedProof": false,
+      "estimatedGas": "37220"
+    },
+    {
+      "network": "ronin",
+      "chainId": 202601,
+      "outcome": "verified",
+      "validProof": true,
+      "tamperedProof": false,
+      "estimatedGas": "252794"
+    },
+    {
+      "network": "cronos",
+      "chainId": 338,
+      "outcome": "verified",
+      "validProof": true,
+      "tamperedProof": false,
+      "estimatedGas": "249645"
+    }
+  ]
+}

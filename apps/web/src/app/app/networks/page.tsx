@@ -13,7 +13,7 @@ export default function NetworksPage() {
         </p>
         <h1 className="mt-1 font-display text-3xl font-bold tracking-tight">Network explorer</h1>
         <p className="mt-1 text-muted">
-          Compatibility evidence and deployment status for all 12 target networks.
+          Compatibility evidence and deployment status for all {NETWORKS.length} target networks.
         </p>
       </div>
       <NetworkMatrix />

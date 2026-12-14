@@ -1,7 +1,7 @@
-import mainnet from "./evidence/chain-probe-2026-12-12-mainnet.json" with { type: "json" };
-import testnet from "./evidence/chain-probe-2026-12-12-testnet.json" with { type: "json" };
-import verifierMainnet from "./evidence/verifier-probe-2026-12-13-mainnet.json" with { type: "json" };
-import verifierTestnet from "./evidence/verifier-probe-2026-12-13-testnet.json" with { type: "json" };
+import mainnet from "./evidence/chain-probe-2026-12-14-mainnet.json" with { type: "json" };
+import testnet from "./evidence/chain-probe-2026-12-14-testnet.json" with { type: "json" };
+import verifierMainnet from "./evidence/verifier-probe-2026-12-14-mainnet.json" with { type: "json" };
+import verifierTestnet from "./evidence/verifier-probe-2026-12-14-testnet.json" with { type: "json" };
 import type { ChainProbeReport, ProbeOutcome } from "./probe.js";
 import type { Environment, NetworkKey } from "./types.js";
 

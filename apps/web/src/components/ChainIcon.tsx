@@ -1,21 +1,36 @@
 import { cn } from "@/lib/cn";
 
 /**
- * Official chain marks, copied from RainbowKit's bundled chain icons (MIT) into /public/chains.
- * Networks without a bundled mark get a neutral monogram instead of a redrawn brand logo.
+ * Official chain marks in /public/chains: copied from RainbowKit's bundled chain icons (MIT), and
+ * Robinhood from Simple Icons (CC0 data). Unknown networks fall back to a neutral monogram.
  */
 const ICONS = new Set([
-  "ethereum",
-  "base",
+  "apechain",
   "arbitrum",
+  "avalanche",
+  "base",
+  "berachain",
+  "blast",
+  "bnb",
+  "celo",
+  "cronos",
+  "ethereum",
+  "gnosis",
+  "hyperevm",
+  "ink",
+  "kaia",
+  "linea",
+  "manta",
+  "mantle",
+  "monad",
   "optimism",
   "polygon",
-  "bnb",
-  "avalanche",
-  "linea",
+  "robinhood",
+  "ronin",
   "scroll",
-  "mantle",
+  "unichain",
   "zksync",
+  "zora",
 ]);
 
 export function ChainIcon({

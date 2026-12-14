@@ -1,3 +1,4 @@
+import { NETWORKS } from "@cipher-protocol/chain-config";
 import { createHash } from "node:crypto";
 import { PGlite } from "@electric-sql/pglite";
 import type { FastifyInstance } from "fastify";
@@ -55,10 +56,10 @@ describe("public API", () => {
     expect(r.headers["access-control-allow-origin"]).toBe("https://app.example");
   });
 
-  it("lists all 12 networks with honest deployment status", async () => {
+  it("lists every registry network with honest deployment status", async () => {
     const r = await app.inject("/v1/networks");
     const body = r.json() as { mainnet: { deployment: string } }[];
-    expect(body).toHaveLength(12);
+    expect(body).toHaveLength(NETWORKS.length);
     expect(body.every((n) => n.mainnet.deployment === "not-deployed")).toBe(true);
   });
 

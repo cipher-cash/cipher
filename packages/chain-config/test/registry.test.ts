@@ -25,17 +25,34 @@ const REQUIRED_KEYS = [
   "scroll",
   "zksync",
   "mantle",
+  "unichain",
+  "ink",
+  "zora",
+  "blast",
+  "celo",
+  "manta",
+  "apechain",
+  "gnosis",
+  "berachain",
+  "monad",
+  "hyperevm",
+  "kaia",
+  "ronin",
+  "cronos",
 ];
 
+// viem marks HyperEVM mainnet (chain 999) as `testnet: true`; the registry classifies it as mainnet.
+const VIEM_TESTNET_FLAG_EXCEPTIONS = new Set([999]);
+
 describe("network registry", () => {
-  it("covers exactly the 12 target networks", () => {
+  it("covers exactly the 26 target networks", () => {
     expect(NETWORKS.map((n) => n.key).sort()).toEqual([...REQUIRED_KEYS].sort());
   });
 
   it("has unique chain ids across mainnets and testnets", () => {
     const ids = listChainIds();
-    expect(ids).toHaveLength(24);
-    expect(new Set(ids).size).toBe(24);
+    expect(ids).toHaveLength(52);
+    expect(new Set(ids).size).toBe(52);
   });
 
   it("splits environments correctly", () => {
@@ -43,8 +60,8 @@ describe("network registry", () => {
       expect(n.mainnet.environment).toBe("mainnet");
       expect(n.testnet.environment).toBe("testnet");
     }
-    expect(listChainIds("mainnet")).toHaveLength(12);
-    expect(listChainIds("testnet")).toHaveLength(12);
+    expect(listChainIds("mainnet")).toHaveLength(26);
+    expect(listChainIds("testnet")).toHaveLength(26);
   });
 
   it("derives chain identity from viem/chains rather than hand-typed values", () => {
@@ -58,7 +75,9 @@ describe("network registry", () => {
         expect(v, `viem chain ${e.chainId}`).toBeDefined();
         expect(e.nativeCurrency.decimals).toBe(18);
         expect(e.defaultRpcUrl.startsWith("https://")).toBe(true);
-        expect(Boolean(v?.testnet)).toBe(e.environment === "testnet");
+        if (!VIEM_TESTNET_FLAG_EXCEPTIONS.has(e.chainId)) {
+          expect(Boolean(v?.testnet)).toBe(e.environment === "testnet");
+        }
       }
     }
   });
@@ -88,8 +107,8 @@ describe("chain lookup", () => {
   it("resolves known chains and rejects unknown ones", () => {
     expect(getChain(8453).network.key).toBe("base");
     expect(getChain(84532).endpoint.environment).toBe("testnet");
-    expect(isSupportedChainId(999_999_999)).toBe(false);
-    expect(() => getChain(999_999_999)).toThrow(UnsupportedChainError);
+    expect(isSupportedChainId(123_456_789)).toBe(false);
+    expect(() => getChain(123_456_789)).toThrow(UnsupportedChainError);
   });
 
   it("builds explorer links", () => {

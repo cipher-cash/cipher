@@ -13,7 +13,21 @@ export type NetworkKey =
   | "linea"
   | "scroll"
   | "zksync"
-  | "mantle";
+  | "mantle"
+  | "unichain"
+  | "ink"
+  | "zora"
+  | "blast"
+  | "celo"
+  | "manta"
+  | "apechain"
+  | "gnosis"
+  | "berachain"
+  | "monad"
+  | "hyperevm"
+  | "kaia"
+  | "ronin"
+  | "cronos";
 
 export type Environment = "mainnet" | "testnet";
 

@@ -1,0 +1,692 @@
+{
+  "probedAt": "2026-12-14T03:19:45.833Z",
+  "environment": "mainnet",
+  "reports": [
+    {
+      "network": "ethereum",
+      "chainId": 1,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 1
+    },
+    {
+      "network": "base",
+      "chainId": 8453,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 8453
+    },
+    {
+      "network": "arbitrum",
+      "chainId": 42161,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 42161
+    },
+    {
+      "network": "optimism",
+      "chainId": 10,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 10
+    },
+    {
+      "network": "polygon",
+      "chainId": 137,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 137
+    },
+    {
+      "network": "bnb",
+      "chainId": 56,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 56
+    },
+    {
+      "network": "avalanche",
+      "chainId": 43114,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 43114
+    },
+    {
+      "network": "linea",
+      "chainId": 59144,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 59144
+    },
+    {
+      "network": "scroll",
+      "chainId": 534352,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 534352
+    },
+    {
+      "network": "mantle",
+      "chainId": 5000,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 5000
+    },
+    {
+      "network": "robinhood",
+      "chainId": 4663,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 4663
+    },
+    {
+      "network": "zksync",
+      "chainId": 324,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 324
+    },
+    {
+      "network": "unichain",
+      "chainId": 130,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 130
+    },
+    {
+      "network": "ink",
+      "chainId": 57073,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 57073
+    },
+    {
+      "network": "zora",
+      "chainId": 7777777,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 7777777
+    },
+    {
+      "network": "blast",
+      "chainId": 81457,
+      "results": [
+        {
+          "probe": "eth_chainId",
+          "outcome": "error",
+          "detail": "HTTP request failed."
+        }
+      ]
+    },
+    {
+      "network": "celo",
+      "chainId": 42220,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 42220
+    },
+    {
+      "network": "manta",
+      "chainId": 169,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 169
+    },
+    {
+      "network": "apechain",
+      "chainId": 33139,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 33139
+    },
+    {
+      "network": "gnosis",
+      "chainId": 100,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 100
+    },
+    {
+      "network": "berachain",
+      "chainId": 80094,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 80094
+    },
+    {
+      "network": "monad",
+      "chainId": 143,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 143
+    },
+    {
+      "network": "hyperevm",
+      "chainId": 999,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 999
+    },
+    {
+      "network": "kaia",
+      "chainId": 8217,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 8217
+    },
+    {
+      "network": "ronin",
+      "chainId": 2020,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 2020
+    },
+    {
+      "network": "cronos",
+      "chainId": 25,
+      "results": [
+        {
+          "probe": "bn254.ecAdd(0x06)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecMul(0x07)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "bn254.ecPairing(0x08) empty",
+          "outcome": "supported"
+        },
+        {
+          "probe": "PUSH0 (EIP-3855)",
+          "outcome": "supported"
+        },
+        {
+          "probe": "TSTORE/TLOAD (EIP-1153)",
+          "outcome": "supported"
+        }
+      ],
+      "rpcChainId": 25
+    }
+  ]
+}

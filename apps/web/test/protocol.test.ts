@@ -21,8 +21,8 @@ describe("data loaders never fabricate data", () => {
 });
 
 describe("wallet configuration", () => {
-  it("exposes all 24 supported chains, testnets first", () => {
-    expect(SUPPORTED_CHAINS).toHaveLength(24);
-    expect(SUPPORTED_CHAINS.slice(0, 12).every((c) => c.testnet)).toBe(true);
+  it("exposes all 52 supported chains, testnets first", () => {
+    expect(SUPPORTED_CHAINS).toHaveLength(52);
+    expect(SUPPORTED_CHAINS.slice(0, 26).every((c) => c.testnet)).toBe(true);
   });
 });

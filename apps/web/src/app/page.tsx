@@ -1,3 +1,4 @@
+import { NETWORKS, VERIFIER_PROBES, getDeployment } from "@cipher-protocol/chain-config";
 import {
   ArrowRight,
   CircleCheck,
@@ -41,6 +42,14 @@ const STATUS_TONE: Record<Status, Tone> = {
 const FEATURE_ICONS = [EyeOff, ShieldCheck, Layers, KeyRound] as const;
 const SMALL_ICONS = [ShieldAlert, Users, SquareTerminal] as const;
 // Full-bleed content with gutters that grow on wide screens (no centred max-width column).
+const NET_COUNT = NETWORKS.length;
+const CHAIN_IDS = NET_COUNT * 2;
+const MAINNET_VERIFIED = VERIFIER_PROBES.mainnet.reports.filter(
+  (r) => r.outcome === "verified",
+).length;
+const SEPOLIA_CONTRACTS = Object.keys(getDeployment(11155111).contracts).length;
+const CUSTOM_VM = NETWORKS.filter((n) => n.features.execution === "custom-vm").length;
+
 const WRAP = "w-full px-5 md:px-10 2xl:px-16";
 
 function SectionHeading({
@@ -120,8 +129,8 @@ export default function Home() {
               </div>
               <dl className="mt-14 grid max-w-xl grid-cols-2 2xl:max-w-2xl border-t border-l border-border sm:grid-cols-4">
                 {[
-                  ["24", "chain ids probed"],
-                  ["12/12", "mainnets verify"],
+                  [String(CHAIN_IDS), "chain ids probed"],
+                  [`${MAINNET_VERIFIED}/${NET_COUNT}`, "mainnets verify"],
                   ["≤50", "bps fee cap"],
                   ["0", "admin fund access"],
                 ].map(([v, l]) => (
@@ -146,7 +155,7 @@ export default function Home() {
             index="01"
             eyebrow="Deployment"
             title="Live on Sepolia. Nowhere else."
-            lead="Twelve contracts on the Sepolia testnet, verified on-chain after deployment. Values below come from the generated manifest and recorded probes — nothing is typed by hand."
+            lead={`${SEPOLIA_CONTRACTS} contracts on the Sepolia testnet, verified on-chain after deployment. Values below come from the generated manifest and recorded probes — nothing is typed by hand.`}
           />
           <div className="mt-12">
             <StatusConsole />
@@ -203,15 +212,18 @@ export default function Home() {
           <SectionHeading
             index="03"
             eyebrow="Networks"
-            title="Twelve chains. Zero assumptions."
+            title={`${NET_COUNT} chains. Zero assumptions.`}
             lead="Each network gets an independent deployment, its own addresses and its own gas profile. Compatibility is probed on-chain, not presumed — ZKsync Era runs on a separate toolchain."
           />
           <div className="mt-12 grid grid-cols-2 border-t border-l border-border lg:grid-cols-4">
             {[
-              ["24", "chain IDs in the registry (12 mainnets, 12 testnets)"],
-              ["12", "contracts live on Sepolia — none on any mainnet"],
+              [
+                String(CHAIN_IDS),
+                `chain IDs in the registry (${NET_COUNT} mainnets, ${NET_COUNT} testnets)`,
+              ],
+              [String(SEPOLIA_CONTRACTS), "contracts live on Sepolia — none on any mainnet"],
               ["5", "read-only opcode and precompile probes per chain"],
-              ["1", "custom-VM network needing its own compiler path"],
+              [String(CUSTOM_VM), "custom-VM network needing its own compiler path"],
             ].map(([n, label]) => (
               <div key={label} className="border-r border-b border-border bg-surface/60 p-6">
                 <p className="font-mono text-4xl font-semibold tracking-tight text-accent">{n}</p>

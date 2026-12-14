@@ -2,10 +2,10 @@ import { describe, expect, it } from "vitest";
 import { buildMatrixRows } from "@/lib/networks";
 
 describe("buildMatrixRows", () => {
-  it.each(["testnet", "mainnet"] as const)("lists all 12 networks for %s", (env) => {
+  it.each(["testnet", "mainnet"] as const)("lists all 26 networks for %s", (env) => {
     const rows = buildMatrixRows(env);
-    expect(rows).toHaveLength(12);
-    expect(new Set(rows.map((r) => r.chainId)).size).toBe(12);
+    expect(rows).toHaveLength(26);
+    expect(new Set(rows.map((r) => r.chainId)).size).toBe(26);
   });
 
   it("reports only deployments present in a generated manifest (Sepolia)", () => {

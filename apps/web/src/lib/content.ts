@@ -97,7 +97,7 @@ export const PHASES: { title: string; body: string; status: Status }[] = [
   },
   {
     title: "Cryptography",
-    body: "Spec, circuits, test vectors; verifier checked on all 12 mainnets.",
+    body: "Spec, circuits, test vectors; verifier probed on every target mainnet.",
     status: "Done",
   },
   {
