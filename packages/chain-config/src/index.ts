@@ -14,7 +14,12 @@ export {
   rpcEnvVar,
   type ResolvedChain,
 } from "./registry.js";
-export { getDeployment, parseDeploymentManifest, registerDeployment } from "./deployments.js";
+export {
+  getDeployment,
+  listDeployments,
+  parseDeploymentManifest,
+  registerDeployment,
+} from "./deployments.js";
 export {
   PROBE_SNAPSHOTS,
   VERIFIER_PROBES,

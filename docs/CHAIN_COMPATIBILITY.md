@@ -5,12 +5,12 @@ Source of truth: `packages/chain-config/src/networks.ts` (policy + documented fl
 
 ## How compatibility is established
 
-| Level        | Meaning                                                                                                      |
-| ------------ | ------------------------------------------------------------------------------------------------------------ |
-| `documented` | The chain's documentation claims support. Not verified by CIPHER.                                            |
-| `unverified` | Unclear, partial, or recently changed. Must be probed.                                                       |
-| Probe ✅     | A read-only `eth_call` against a public RPC executed the opcode/precompile and returned the expected result. |
-| Deployed ✅  | A CIPHER testnet deployment passed its verifier test. **Sepolia only.**                                      |
+| Level        | Meaning                                                                                                          |
+| ------------ | ---------------------------------------------------------------------------------------------------------------- |
+| `documented` | The chain's documentation claims support. Not verified by CIPHER.                                                |
+| `unverified` | Unclear, partial, or recently changed. Must be probed.                                                           |
+| Probe ✅     | A read-only `eth_call` against a public RPC executed the opcode/precompile and returned the expected result.     |
+| Deployed ✅  | A CIPHER testnet deployment passed its post-deploy checks. **Sepolia, Base, OP, Arbitrum, Unichain, Ink, Zora.** |
 
 Re-run: `pnpm --filter @cipher-protocol/chain-config probe testnet` (or `mainnet`, or chain ids).
 The probe checks `eth_chainId`, `ecAdd(0x06)` and `ecMul(0x07)` against a locally computed 2·G,

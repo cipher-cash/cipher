@@ -214,7 +214,7 @@ export function Footer() {
           <p>© 2026 CIPHER Protocol contributors</p>
           <p className="flex flex-wrap items-center gap-x-4 gap-y-1">
             <span className="text-warning">Not audited</span>
-            <span>Sepolia testnet only</span>
+            <span>Testnets only</span>
             <span>Do not use with real funds</span>
           </p>
         </div>

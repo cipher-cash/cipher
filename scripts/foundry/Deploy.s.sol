@@ -155,8 +155,11 @@ contract Deploy is Script {
     }
 
     function _guardMainnet() internal view {
-        uint256[12] memory mainnets =
-            [uint256(1), 56, 137, 42_161, 10, 8453, 43_114, 4663, 59_144, 534_352, 324, 5000];
+        // Every mainnet in packages/chain-config (26). Keep in sync when a network is added.
+        uint256[26] memory mainnets = [
+            uint256(1), 8453, 42_161, 10, 137, 56, 43_114, 59_144, 534_352, 5000, 4663, 324, 130,
+            57_073, 7_777_777, 81_457, 42_220, 169, 33_139, 100, 80_094, 143, 999, 8217, 2020, 25
+        ];
         for (uint256 i; i < mainnets.length; ++i) {
             if (block.chainid == mainnets[i] && !vm.envOr("ALLOW_MAINNET", false)) {
                 revert MainnetDeploymentBlocked(block.chainid);

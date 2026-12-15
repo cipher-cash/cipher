@@ -1,4 +1,9 @@
-import { NETWORKS, VERIFIER_PROBES, getDeployment } from "@cipher-protocol/chain-config";
+import {
+  NETWORKS,
+  VERIFIER_PROBES,
+  getDeployment,
+  listDeployments,
+} from "@cipher-protocol/chain-config";
 import {
   ArrowRight,
   CircleCheck,
@@ -49,6 +54,7 @@ const MAINNET_VERIFIED = VERIFIER_PROBES.mainnet.reports.filter(
   (r) => r.outcome === "verified",
 ).length;
 const SEPOLIA_CONTRACTS = Object.keys(getDeployment(11155111).contracts).length;
+const TESTNET_DEPLOYMENTS = listDeployments().filter((d) => d.status === "testnet-deployed").length;
 const CUSTOM_VM = NETWORKS.filter((n) => n.features.execution === "custom-vm").length;
 
 const HOW_IT_WORKS = [
@@ -174,8 +180,8 @@ export default function Home() {
           <SectionHeading
             index="01"
             eyebrow="Deployment"
-            title="Live on Sepolia. Nowhere else."
-            lead={`${SEPOLIA_CONTRACTS} contracts on the Sepolia testnet, verified on-chain after deployment. Values below come from the generated manifest and recorded probes — nothing is typed by hand.`}
+            title={`Live on ${TESTNET_DEPLOYMENTS} testnets. No mainnet.`}
+            lead={`${SEPOLIA_CONTRACTS} contracts on each of ${TESTNET_DEPLOYMENTS} testnets, verified on-chain after deployment. The console below reads Sepolia. Values below come from the generated manifest and recorded probes — nothing is typed by hand.`}
           />
           <div className="mt-12">
             <StatusConsole />
@@ -257,7 +263,7 @@ export default function Home() {
                 String(CHAIN_IDS),
                 `chain IDs in the registry (${NET_COUNT} mainnets, ${NET_COUNT} testnets)`,
               ],
-              [String(SEPOLIA_CONTRACTS), "contracts live on Sepolia — none on any mainnet"],
+              [String(TESTNET_DEPLOYMENTS), "testnets with live contracts — none on any mainnet"],
               ["5", "read-only opcode and precompile probes per chain"],
               [String(CUSTOM_VM), "custom-VM network needing its own compiler path"],
             ].map(([n, label]) => (

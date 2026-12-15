@@ -15,7 +15,7 @@ describe("CipherClient construction", () => {
   });
 
   it("never fabricates addresses for undeployed chains", () => {
-    const client = new CipherClient({ chainId: 84_532, rpcUrl: "http://127.0.0.1:1" });
+    const client = new CipherClient({ chainId: 80_002, rpcUrl: "http://127.0.0.1:1" });
     expect(client.isDeployed()).toBe(false);
     try {
       client.address("PrivacyPool.NATIVE");

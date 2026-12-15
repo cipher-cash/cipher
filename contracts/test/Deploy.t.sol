@@ -75,4 +75,15 @@ contract DeployTest is Test {
         vm.expectRevert(abi.encodeWithSelector(Deploy.MainnetDeploymentBlocked.selector, 1));
         script.run();
     }
+
+    /// Networks added after the first twelve (Monad, HyperEVM, Cronos, ...) are blocked too.
+    function test_runRefusesNewerMainnets() public {
+        uint256[3] memory ids = [uint256(143), 999, 25];
+        vm.setEnv("FINAL_ADMIN", vm.toString(timelock));
+        for (uint256 i; i < ids.length; ++i) {
+            vm.chainId(ids[i]);
+            vm.expectRevert(abi.encodeWithSelector(Deploy.MainnetDeploymentBlocked.selector, ids[i]));
+            script.run();
+        }
+    }
 }

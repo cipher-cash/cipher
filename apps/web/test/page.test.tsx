@@ -16,8 +16,8 @@ describe("landing page", () => {
     render(<Home />);
     const table = screen.getByRole("table");
     expect(within(table).getAllByRole("row")).toHaveLength(27);
-    expect(within(table).getAllByText("Not deployed")).toHaveLength(25);
-    expect(within(table).getAllByText("Testnet deployed")).toHaveLength(1);
+    expect(within(table).getAllByText("Not deployed")).toHaveLength(19);
+    expect(within(table).getAllByText("Testnet deployed")).toHaveLength(7);
   });
 
   it("links to the source repository on GitHub", () => {

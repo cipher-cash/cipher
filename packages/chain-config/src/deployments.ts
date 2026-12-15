@@ -37,6 +37,11 @@ export function getDeployment(chainId: number): DeploymentManifest {
   return DEPLOYMENTS.get(chainId) ?? { chainId, status: "not-deployed", contracts: {} };
 }
 
+/** Every registered manifest, ordered by chain id. */
+export function listDeployments(): DeploymentManifest[] {
+  return [...DEPLOYMENTS.values()].sort((a, b) => a.chainId - b.chainId);
+}
+
 export function registerDeployment(manifest: DeploymentManifest): void {
   DEPLOYMENTS.set(manifest.chainId, parseDeploymentManifest(manifest));
 }

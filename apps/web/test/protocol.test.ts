@@ -4,7 +4,7 @@ import { SUPPORTED_CHAINS } from "@/lib/wagmi";
 
 describe("data loaders never fabricate data", () => {
   it("reports an explicit empty state for undeployed networks", async () => {
-    expect(await loadProtocolStatus(84_532)).toEqual({
+    expect(await loadProtocolStatus(80_002)).toEqual({
       state: "empty",
       reason: "CIPHER contracts are not deployed on this network yet.",
     });

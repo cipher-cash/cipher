@@ -4,7 +4,7 @@
 
 <p align="center">
   <img alt="Status: pre-audit" src="https://img.shields.io/badge/status-pre--audit-e3b873?style=flat-square&labelColor=222831" />
-  <img alt="Network: Sepolia testnet" src="https://img.shields.io/badge/network-sepolia%20testnet-948979?style=flat-square&labelColor=222831" />
+  <img alt="Networks: 7 testnets" src="https://img.shields.io/badge/networks-7%20testnets-948979?style=flat-square&labelColor=222831" />
   <img alt="Proofs: Groth16 BN254" src="https://img.shields.io/badge/proofs-groth16%20%C2%B7%20bn254-dfd0b8?style=flat-square&labelColor=222831" />
   <img alt="Solidity 0.8.28" src="https://img.shields.io/badge/solidity-0.8.28-393e46?style=flat-square&labelColor=222831" />
   <a href="https://x.com/ciphercash_fi"><img alt="X @ciphercash_fi" src="https://img.shields.io/badge/@ciphercash__fi-follow-dfd0b8?style=flat-square&logo=x&logoColor=dfd0b8&labelColor=222831" /></a>
@@ -18,10 +18,10 @@
 
 # CIPHER Protocol
 
-**Universal EVM Privacy Infrastructure** — pre-audit, testnet-first, **deployed on Sepolia only**.
+**Universal EVM Privacy Infrastructure** — pre-audit, testnet-first, **deployed on 7 testnets only**.
 
 > ⚠️ Nothing in this repository has been independently audited. Verifier keys come from an **insecure
-> development setup**. Contracts are deployed on the Sepolia **testnet** only — none on any mainnet.
+> development setup**. Contracts are deployed on **testnets** only — none on any mainnet.
 > Do not use with real funds.
 
 CIPHER is a non-custodial, bounded privacy pool for EVM networks. Withdrawals prove in zero knowledge that a
@@ -60,16 +60,20 @@ pnpm probe:chains testnet     # read-only chain compatibility probe
 pnpm probe:verifier testnet   # read-only Groth16 verifier probe via eth_call state override
 ```
 
-## Deployment (Sepolia testnet)
+## Deployments (testnets only)
 
-| Contract                 | Address                                                                                                                         |
-| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| PrivacyPool (native ETH) | [`0x7f3B1d15f717F96258Bf065519AA62E5dd0B394d`](https://sepolia.etherscan.io/address/0x7f3B1d15f717F96258Bf065519AA62E5dd0B394d) |
-| WithdrawVerifier         | [`0x13234c977ECD7b0F3A66dF80542337EC84B7D739`](https://sepolia.etherscan.io/address/0x13234c977ECD7b0F3A66dF80542337EC84B7D739) |
-| AccessControlManager     | [`0xcc2983B02cf5d77944ECd59b18bDcD2C70A2a89C`](https://sepolia.etherscan.io/address/0xcc2983B02cf5d77944ECd59b18bDcD2C70A2a89C) |
+| Testnet          | Chain id  | PrivacyPool (native ETH)                                                                                                                   | All 12 addresses                                                           |
+| ---------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------- |
+| Unichain Sepolia | 1301      | [`0xc2108285b711CEEbe48bd387Cad08508243BdD58`](https://sepolia.uniscan.xyz/address/0xc2108285b711CEEbe48bd387Cad08508243BdD58)             | [`deployments/unichain/1301.json`](deployments/unichain/1301.json)         |
+| Base Sepolia     | 84532     | [`0xc2108285b711CEEbe48bd387Cad08508243BdD58`](https://sepolia.basescan.org/address/0xc2108285b711CEEbe48bd387Cad08508243BdD58)            | [`deployments/base/84532.json`](deployments/base/84532.json)               |
+| Arbitrum Sepolia | 421614    | [`0xc2108285b711CEEbe48bd387Cad08508243BdD58`](https://sepolia.arbiscan.io/address/0xc2108285b711CEEbe48bd387Cad08508243BdD58)             | [`deployments/arbitrum/421614.json`](deployments/arbitrum/421614.json)     |
+| Ink Sepolia      | 763373    | [`0xc2108285b711CEEbe48bd387Cad08508243BdD58`](https://explorer-sepolia.inkonchain.com/address/0xc2108285b711CEEbe48bd387Cad08508243BdD58) | [`deployments/ink/763373.json`](deployments/ink/763373.json)               |
+| Ethereum Sepolia | 11155111  | [`0x7f3B1d15f717F96258Bf065519AA62E5dd0B394d`](https://sepolia.etherscan.io/address/0x7f3B1d15f717F96258Bf065519AA62E5dd0B394d)            | [`deployments/ethereum/11155111.json`](deployments/ethereum/11155111.json) |
+| OP Sepolia       | 11155420  | [`0xc2108285b711CEEbe48bd387Cad08508243BdD58`](https://sepolia-optimism.etherscan.io/address/0xc2108285b711CEEbe48bd387Cad08508243BdD58)   | [`deployments/optimism/11155420.json`](deployments/optimism/11155420.json) |
+| Zora Sepolia     | 999999999 | [`0xc2108285b711CEEbe48bd387Cad08508243BdD58`](https://sepolia.explorer.zora.energy/address/0xc2108285b711CEEbe48bd387Cad08508243BdD58)    | [`deployments/zora/999999999.json`](deployments/zora/999999999.json)       |
 
-All twelve addresses: [`deployments/ethereum/11155111.json`](deployments/ethereum/11155111.json) (generated from the
-broadcast, never typed by hand).
+Every manifest is generated from the Foundry broadcast by `scripts/testnet/make-manifest.mjs`, never typed by hand.
+No contract is deployed on any mainnet; `Deploy.s.sol` refuses all 26 mainnet chain ids.
 
 ## Documentation
 

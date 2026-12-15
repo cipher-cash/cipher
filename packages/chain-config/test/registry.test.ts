@@ -6,6 +6,7 @@ import {
   explorerTxUrl,
   getChain,
   getDeployment,
+  listDeployments,
   isSupportedChainId,
   listChainIds,
   parseDeploymentManifest,
@@ -141,14 +142,18 @@ describe("resolveRpcUrl", () => {
 });
 
 describe("deployment manifests", () => {
-  it("reports only the Sepolia testnet as deployed", () => {
+  it("reports exactly the seven deployed testnets, each with all twelve contracts", () => {
+    const live = new Set([11155111, 84532, 11155420, 421614, 1301, 763373, 999999999]);
     for (const id of listChainIds()) {
-      if (id === 11155111) continue;
-      expect(getDeployment(id)).toEqual({ chainId: id, status: "not-deployed", contracts: {} });
+      const d = getDeployment(id);
+      if (!live.has(id)) {
+        expect(d).toEqual({ chainId: id, status: "not-deployed", contracts: {} });
+        continue;
+      }
+      expect(d.status).toBe("testnet-deployed");
+      expect(Object.keys(d.contracts)).toHaveLength(12);
     }
-    const sepolia = getDeployment(11155111);
-    expect(sepolia.status).toBe("testnet-deployed");
-    expect(Object.keys(sepolia.contracts)).toHaveLength(12);
+    expect(listDeployments().map((d) => d.chainId)).toEqual([...live].sort((a, b) => a - b));
   });
 
   it("accepts and checksums a valid manifest", () => {

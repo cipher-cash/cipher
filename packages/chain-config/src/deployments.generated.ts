@@ -3,22 +3,136 @@ import type { DeploymentManifest } from "./types.js";
 
 export const GENERATED_DEPLOYMENTS: readonly DeploymentManifest[] = [
   {
-    chainId: 11155111,
-    status: "testnet-deployed",
-    contracts: {
-      AccessControlManager: "0xcc2983B02cf5d77944ECd59b18bDcD2C70A2a89C",
-      AssetRegistry: "0x7197b4b8B2f48699073d9E69f4c4cC90f82516bF",
-      CommitmentVerifier: "0x26564999c5633Fcb29D6Cc3a8544ABE102B98d31",
-      CompliancePolicyManager: "0xb4Cb844F420E9e75F6401Bad1a6754570C257E23",
-      EmergencyPauseManager: "0x73C286a34f4aFB24e67bDC57714583358657db19",
-      FeeManager: "0x483c4Eb828B473eDc4bE3A428e56Ea42D0aC269b",
-      NetworkRegistry: "0x49529C5b4805ec31f974544228FBE57718FF7C54",
-      NullifierRegistry: "0xc68bd29A082E07248E84376dC5eedeE581EF121F",
-      "PrivacyPool.NATIVE": "0x7f3B1d15f717F96258Bf065519AA62E5dd0B394d",
-      ProtocolRegistry: "0x13500d7DaE287C75568E774884CBf397844E9864",
-      VerifierRegistry: "0xe927b1AA2ED048aD2275475506ceF1D3a73169df",
-      WithdrawVerifier: "0x13234c977ECD7b0F3A66dF80542337EC84B7D739",
+    "chainId": 1301,
+    "status": "testnet-deployed",
+    "contracts": {
+      "AccessControlManager": "0xAA2E3022A27798bA1e111A8673ad91b235B19f33",
+      "AssetRegistry": "0x1cb01C318608C7A0FE7F45E53eb1AE87AC209b4b",
+      "CommitmentVerifier": "0x8A800Dc4fbd324CfdD0cb420be697ae95dD5B772",
+      "CompliancePolicyManager": "0x49C6dAb415424FBaCb467Bb15749ca3955e187d2",
+      "EmergencyPauseManager": "0x46435e815D4a4b43aE98076AC584b9276f526d62",
+      "FeeManager": "0x2aeE66f3B573823Bb1636B69e70460D9c1263C63",
+      "NetworkRegistry": "0x5e518AfB2b7DaEEdb9fdb7bb88340aCa57232941",
+      "NullifierRegistry": "0x1997Da6b552a9385f59145010Eb5B220ce5235A2",
+      "PrivacyPool.NATIVE": "0xc2108285b711CEEbe48bd387Cad08508243BdD58",
+      "ProtocolRegistry": "0x559102CB1aC8E10d89B0d87af278b59960caD622",
+      "VerifierRegistry": "0xbbe1E8D43BBE56fcF2F88e376D60df83fcc817e8",
+      "WithdrawVerifier": "0x2d1910E319A076954fe8Ef28A701cBF0CFAfAad5"
     },
-    deployedAtBlock: 12332396,
+    "deployedAtBlock": 70486046
   },
+  {
+    "chainId": 84532,
+    "status": "testnet-deployed",
+    "contracts": {
+      "AccessControlManager": "0xAA2E3022A27798bA1e111A8673ad91b235B19f33",
+      "AssetRegistry": "0x1cb01C318608C7A0FE7F45E53eb1AE87AC209b4b",
+      "CommitmentVerifier": "0x8A800Dc4fbd324CfdD0cb420be697ae95dD5B772",
+      "CompliancePolicyManager": "0x49C6dAb415424FBaCb467Bb15749ca3955e187d2",
+      "EmergencyPauseManager": "0x46435e815D4a4b43aE98076AC584b9276f526d62",
+      "FeeManager": "0x2aeE66f3B573823Bb1636B69e70460D9c1263C63",
+      "NetworkRegistry": "0x5e518AfB2b7DaEEdb9fdb7bb88340aCa57232941",
+      "NullifierRegistry": "0x1997Da6b552a9385f59145010Eb5B220ce5235A2",
+      "PrivacyPool.NATIVE": "0xc2108285b711CEEbe48bd387Cad08508243BdD58",
+      "ProtocolRegistry": "0x559102CB1aC8E10d89B0d87af278b59960caD622",
+      "VerifierRegistry": "0xbbe1E8D43BBE56fcF2F88e376D60df83fcc817e8",
+      "WithdrawVerifier": "0x2d1910E319A076954fe8Ef28A701cBF0CFAfAad5"
+    },
+    "deployedAtBlock": 72082142
+  },
+  {
+    "chainId": 421614,
+    "status": "testnet-deployed",
+    "contracts": {
+      "AccessControlManager": "0xAA2E3022A27798bA1e111A8673ad91b235B19f33",
+      "AssetRegistry": "0x1cb01C318608C7A0FE7F45E53eb1AE87AC209b4b",
+      "CommitmentVerifier": "0x8A800Dc4fbd324CfdD0cb420be697ae95dD5B772",
+      "CompliancePolicyManager": "0x49C6dAb415424FBaCb467Bb15749ca3955e187d2",
+      "EmergencyPauseManager": "0x46435e815D4a4b43aE98076AC584b9276f526d62",
+      "FeeManager": "0x2aeE66f3B573823Bb1636B69e70460D9c1263C63",
+      "NetworkRegistry": "0x5e518AfB2b7DaEEdb9fdb7bb88340aCa57232941",
+      "NullifierRegistry": "0x1997Da6b552a9385f59145010Eb5B220ce5235A2",
+      "PrivacyPool.NATIVE": "0xc2108285b711CEEbe48bd387Cad08508243BdD58",
+      "ProtocolRegistry": "0x559102CB1aC8E10d89B0d87af278b59960caD622",
+      "VerifierRegistry": "0xbbe1E8D43BBE56fcF2F88e376D60df83fcc817e8",
+      "WithdrawVerifier": "0x2d1910E319A076954fe8Ef28A701cBF0CFAfAad5"
+    },
+    "deployedAtBlock": 337899249
+  },
+  {
+    "chainId": 763373,
+    "status": "testnet-deployed",
+    "contracts": {
+      "AccessControlManager": "0xAA2E3022A27798bA1e111A8673ad91b235B19f33",
+      "AssetRegistry": "0x1cb01C318608C7A0FE7F45E53eb1AE87AC209b4b",
+      "CommitmentVerifier": "0x8A800Dc4fbd324CfdD0cb420be697ae95dD5B772",
+      "CompliancePolicyManager": "0x49C6dAb415424FBaCb467Bb15749ca3955e187d2",
+      "EmergencyPauseManager": "0x46435e815D4a4b43aE98076AC584b9276f526d62",
+      "FeeManager": "0x2aeE66f3B573823Bb1636B69e70460D9c1263C63",
+      "NetworkRegistry": "0x5e518AfB2b7DaEEdb9fdb7bb88340aCa57232941",
+      "NullifierRegistry": "0x1997Da6b552a9385f59145010Eb5B220ce5235A2",
+      "PrivacyPool.NATIVE": "0xc2108285b711CEEbe48bd387Cad08508243BdD58",
+      "ProtocolRegistry": "0x559102CB1aC8E10d89B0d87af278b59960caD622",
+      "VerifierRegistry": "0xbbe1E8D43BBE56fcF2F88e376D60df83fcc817e8",
+      "WithdrawVerifier": "0x2d1910E319A076954fe8Ef28A701cBF0CFAfAad5"
+    },
+    "deployedAtBlock": 68335326
+  },
+  {
+    "chainId": 11155111,
+    "status": "testnet-deployed",
+    "contracts": {
+      "AccessControlManager": "0xcc2983B02cf5d77944ECd59b18bDcD2C70A2a89C",
+      "AssetRegistry": "0x7197b4b8B2f48699073d9E69f4c4cC90f82516bF",
+      "CommitmentVerifier": "0x26564999c5633Fcb29D6Cc3a8544ABE102B98d31",
+      "CompliancePolicyManager": "0xb4Cb844F420E9e75F6401Bad1a6754570C257E23",
+      "EmergencyPauseManager": "0x73C286a34f4aFB24e67bDC57714583358657db19",
+      "FeeManager": "0x483c4Eb828B473eDc4bE3A428e56Ea42D0aC269b",
+      "NetworkRegistry": "0x49529C5b4805ec31f974544228FBE57718FF7C54",
+      "NullifierRegistry": "0xc68bd29A082E07248E84376dC5eedeE581EF121F",
+      "PrivacyPool.NATIVE": "0x7f3B1d15f717F96258Bf065519AA62E5dd0B394d",
+      "ProtocolRegistry": "0x13500d7DaE287C75568E774884CBf397844E9864",
+      "VerifierRegistry": "0xe927b1AA2ED048aD2275475506ceF1D3a73169df",
+      "WithdrawVerifier": "0x13234c977ECD7b0F3A66dF80542337EC84B7D739"
+    },
+    "deployedAtBlock": 12332396
+  },
+  {
+    "chainId": 11155420,
+    "status": "testnet-deployed",
+    "contracts": {
+      "AccessControlManager": "0xAA2E3022A27798bA1e111A8673ad91b235B19f33",
+      "AssetRegistry": "0x1cb01C318608C7A0FE7F45E53eb1AE87AC209b4b",
+      "CommitmentVerifier": "0x8A800Dc4fbd324CfdD0cb420be697ae95dD5B772",
+      "CompliancePolicyManager": "0x49C6dAb415424FBaCb467Bb15749ca3955e187d2",
+      "EmergencyPauseManager": "0x46435e815D4a4b43aE98076AC584b9276f526d62",
+      "FeeManager": "0x2aeE66f3B573823Bb1636B69e70460D9c1263C63",
+      "NetworkRegistry": "0x5e518AfB2b7DaEEdb9fdb7bb88340aCa57232941",
+      "NullifierRegistry": "0x1997Da6b552a9385f59145010Eb5B220ce5235A2",
+      "PrivacyPool.NATIVE": "0xc2108285b711CEEbe48bd387Cad08508243BdD58",
+      "ProtocolRegistry": "0x559102CB1aC8E10d89B0d87af278b59960caD622",
+      "VerifierRegistry": "0xbbe1E8D43BBE56fcF2F88e376D60df83fcc817e8",
+      "WithdrawVerifier": "0x2d1910E319A076954fe8Ef28A701cBF0CFAfAad5"
+    },
+    "deployedAtBlock": 52767913
+  },
+  {
+    "chainId": 999999999,
+    "status": "testnet-deployed",
+    "contracts": {
+      "AccessControlManager": "0xAA2E3022A27798bA1e111A8673ad91b235B19f33",
+      "AssetRegistry": "0x1cb01C318608C7A0FE7F45E53eb1AE87AC209b4b",
+      "CommitmentVerifier": "0x8A800Dc4fbd324CfdD0cb420be697ae95dD5B772",
+      "CompliancePolicyManager": "0x49C6dAb415424FBaCb467Bb15749ca3955e187d2",
+      "EmergencyPauseManager": "0x46435e815D4a4b43aE98076AC584b9276f526d62",
+      "FeeManager": "0x2aeE66f3B573823Bb1636B69e70460D9c1263C63",
+      "NetworkRegistry": "0x5e518AfB2b7DaEEdb9fdb7bb88340aCa57232941",
+      "NullifierRegistry": "0x1997Da6b552a9385f59145010Eb5B220ce5235A2",
+      "PrivacyPool.NATIVE": "0xc2108285b711CEEbe48bd387Cad08508243BdD58",
+      "ProtocolRegistry": "0x559102CB1aC8E10d89B0d87af278b59960caD622",
+      "VerifierRegistry": "0xbbe1E8D43BBE56fcF2F88e376D60df83fcc817e8",
+      "WithdrawVerifier": "0x2d1910E319A076954fe8Ef28A701cBF0CFAfAad5"
+    },
+    "deployedAtBlock": 49629375
+  }
 ];
